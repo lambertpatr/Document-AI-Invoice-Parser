@@ -1,0 +1,30 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   NOT PROVIDED
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250128            DATE:     2025-06-03
+PURCHASE ORDER: PO-88048            DUE DATE: 2025-07-03
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+LOCKTITE-THREAD-242 Loctite 242 Medium Strength Thread     13     $29.15    $378.95
+DRILL-COBALT-SET   Heavy Duty M42 Cobalt Jobber Lengt    3.1    $110.36    $342.12
+BOLT-GRADE8-HEX    Grade 8 High-Strength Hex Cap Scre     12     $47.01    $564.12
+SAFETY-GLOVE-CUT5  ANSI Cut Level A5 Nitrile Coated W     21     $33.01    $693.21
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       1,978.40
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         168.16
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $       2,196.56
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250128.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

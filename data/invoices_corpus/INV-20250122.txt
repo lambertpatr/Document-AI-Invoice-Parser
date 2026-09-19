@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250122            DATE:     2025-07-13
+PURCHASE ORDER: PO-88042            DUE DATE: 2025-09-11
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      12    €148.26  €1,779.12
+HMI-KTP-900        SIMATIC HMI Comfort Panel 9-Inch T    2.5    €605.64  €1,514.10
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €       3,293.22
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €         592.78
+SHIPPING & FREIGHT:                                          €         250.00
+================================================================================
+TOTAL DUE:                                                   €       4,136.00
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250122.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

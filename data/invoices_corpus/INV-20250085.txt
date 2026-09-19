@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   US-EIN-41-0948415
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250085            DATE:     2025-08-04
+PURCHASE ORDER: PO-88005            DUE DATE: 2025-09-03
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+LUBE-SYNTH-GREASE  High Temperature Synthetic Bearing     18     $14.34    $258.12
+LOCKTITE-THREAD-242 Loctite 242 Medium Strength Thread     10     $28.69    $286.90
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $         545.02
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $          46.33
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $         641.35
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250085.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

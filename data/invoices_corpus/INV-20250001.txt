@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: AWS Cloud Infrastructure Inc.
+ADDRESS:  410 Terry Ave N, Seattle, WA 98109, USA
+TAX ID:   US-EIN-91-1646860
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250001            DATE:     2025-07-06
+PURCHASE ORDER: N/A            DUE DATE: 2025-08-05
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+S3-STORAGE-STD     Standard S3 Cloud Storage Provisio  14277      $0.02    $285.54
+IAM-KMS-ENCRYPT    Key Management Service Cryptograph    487      $0.03     $14.61
+RDS-PG-MULTI-AZ    Relational Database Postgres Multi    520      $0.36    $187.20
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $         487.35
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $          41.42
+SHIPPING & FREIGHT:                                          $          25.00
+================================================================================
+TOTAL DUE:                                                   $         568.77
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250001.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

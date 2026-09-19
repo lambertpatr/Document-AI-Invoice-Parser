@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250015            DATE:     2025-06-09
+PURCHASE ORDER: N/A            DUE DATE: 2025-08-08
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      14    €146.37  €2,049.18
+PLC-S7-1500        SIMATIC S7-1500 Modular Programmab    4.5  €1,835.06  €8,257.77
+HMI-KTP-900        SIMATIC HMI Comfort Panel 9-Inch T    3.3    €621.41  €2,050.65
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €      12,357.60
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       2,224.37
+SHIPPING & FREIGHT:                                          €          50.00
+================================================================================
+TOTAL DUE:                                                   €      14,631.97
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250015.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

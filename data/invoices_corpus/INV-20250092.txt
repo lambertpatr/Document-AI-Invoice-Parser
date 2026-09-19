@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Dell Technologies Global B.V.
+ADDRESS:  One Dell Way, Round Rock, TX 78682, USA
+TAX ID:   US-EIN-74-2487834
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250092            DATE:     2025-07-02
+PURCHASE ORDER: PO-88012            DUE DATE: 2025-08-01
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+POWEREDGE-R750     Dell PowerEdge R750 2U Rackmount S    2.1  $4,795.19 $10,069.90
+OPTIPLEX-7090      Dell OptiPlex 7090 Micro Desktop C    8.7    $868.80  $7,558.56
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $      17,628.46
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $       1,498.42
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $      19,176.88
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250092.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

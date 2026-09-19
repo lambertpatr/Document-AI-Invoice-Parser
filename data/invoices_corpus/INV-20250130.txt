@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Maersk Ocean Freight & Logistics A/S
+ADDRESS:  Esplanaden 50, 1098 Copenhagen K, Denmark
+TAX ID:   NOT PROVIDED
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250130            DATE:     2025-07-13
+PURCHASE ORDER: PO-88050            DUE DATE: 2025-07-13
+PAYMENT TERMS:  Due Upon Receipt                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+PORT-STORAGE-DEMUR Port Container Yard Demurrage & St    2.6     $78.01    $202.83
+FCL-40HC-FREIGHT   Ocean Freight Standard 40ft High C    2.4  $3,473.04  $8,335.30
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       8,538.13
+DISCOUNT:                                                    -$        426.91
+TAX / VAT (8.5%):                                            $         725.74
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $       8,886.96
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250130.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

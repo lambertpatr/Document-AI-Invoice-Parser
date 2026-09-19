@@ -1,0 +1,6569 @@
+[
+  {
+    "invoice_number": "INV-20250001",
+    "filename": "INV-20250001.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-06",
+    "due_date": "2025-08-05",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 487.35,
+    "discount": 0.0,
+    "tax": 41.42,
+    "shipping": 25.0,
+    "grand_total": 568.77,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 14277,
+        "unit_price": 0.02,
+        "line_total": 285.54
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 487,
+        "unit_price": 0.03,
+        "line_total": 14.61
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 520,
+        "unit_price": 0.36,
+        "line_total": 187.2
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250002",
+    "filename": "INV-20250002.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-28",
+    "due_date": "2025-08-27",
+    "po_number": "PO-88002",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2301.85,
+    "discount": 0.0,
+    "tax": 195.66,
+    "shipping": 0.0,
+    "grand_total": 2497.51,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 14,
+        "unit_price": 46.83,
+        "line_total": 655.62
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 27,
+        "unit_price": 31.48,
+        "line_total": 849.96
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.1,
+        "unit_price": 110.36,
+        "line_total": 342.12
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 31,
+        "unit_price": 14.65,
+        "line_total": 454.15
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250003",
+    "filename": "INV-20250003.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-08",
+    "due_date": "2025-07-08",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 7636.01,
+    "discount": 381.8,
+    "tax": 649.06,
+    "shipping": 50.0,
+    "grand_total": 7953.27,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.2,
+        "unit_price": 72.96,
+        "line_total": 160.51
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.8,
+        "unit_price": 402.35,
+        "line_total": 724.23
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.7,
+        "unit_price": 268.83,
+        "line_total": 457.01
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.8,
+        "unit_price": 3496.81,
+        "line_total": 6294.26
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250004",
+    "filename": "INV-20250004.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-27",
+    "due_date": "2025-09-26",
+    "po_number": "PO-88004",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 9059.66,
+    "discount": 0.0,
+    "tax": 770.07,
+    "shipping": 250.0,
+    "grand_total": 10079.73,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 11,
+        "unit_price": 175.41,
+        "line_total": 1929.51
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 8.2,
+        "unit_price": 869.53,
+        "line_total": 7130.15
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250005",
+    "filename": "INV-20250005.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-06-05",
+    "due_date": "2025-07-05",
+    "po_number": "PO-88005",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2102.45,
+    "discount": 0.0,
+    "tax": 178.71,
+    "shipping": 25.0,
+    "grand_total": 2306.16,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 16606,
+        "unit_price": 0.09,
+        "line_total": 1494.54
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 866,
+        "unit_price": 0.37,
+        "line_total": 320.42
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1511,
+        "unit_price": 0.18,
+        "line_total": 271.98
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 517,
+        "unit_price": 0.03,
+        "line_total": 15.51
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250006",
+    "filename": "INV-20250006.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-25",
+    "due_date": "2025-08-24",
+    "po_number": "PO-88006",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 32737.02,
+    "discount": 0.0,
+    "tax": 2782.65,
+    "shipping": 250.0,
+    "grand_total": 35869.67,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 15,
+        "unit_price": 424.81,
+        "line_total": 6372.15
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.5,
+        "unit_price": 859.74,
+        "line_total": 5588.31
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.4,
+        "unit_price": 4896.76,
+        "line_total": 11752.22
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7269.04,
+        "line_total": 7269.04
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 10,
+        "unit_price": 175.53,
+        "line_total": 1755.3
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250007",
+    "filename": "INV-20250007.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-08",
+    "due_date": "2025-09-07",
+    "po_number": "PO-88007",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1030.33,
+    "discount": 0.0,
+    "tax": 87.58,
+    "shipping": 50.0,
+    "grand_total": 1167.91,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 584,
+        "unit_price": 0.36,
+        "line_total": 210.24
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1736,
+        "unit_price": 0.17,
+        "line_total": 295.12
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 25536,
+        "unit_price": 0.02,
+        "line_total": 510.72
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 475,
+        "unit_price": 0.03,
+        "line_total": 14.25
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250008",
+    "filename": "INV-20250008.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-21",
+    "due_date": "2025-08-20",
+    "po_number": "PO-88008",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 2511.0,
+    "discount": 0.0,
+    "tax": 451.98,
+    "shipping": 50.0,
+    "grand_total": 3012.98,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.1,
+        "unit_price": 297.97,
+        "line_total": 625.74
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.9,
+        "unit_price": 650.09,
+        "line_total": 1885.26
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250009",
+    "filename": "INV-20250009.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-07-11",
+    "po_number": "PO-88009",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2528.9,
+    "discount": 0.0,
+    "tax": 214.96,
+    "shipping": 120.0,
+    "grand_total": 2863.86,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 13,
+        "unit_price": 50.31,
+        "line_total": 654.03
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 20,
+        "unit_price": 31.08,
+        "line_total": 621.6
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 11,
+        "unit_price": 28.64,
+        "line_total": 315.04
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 20,
+        "unit_price": 14.23,
+        "line_total": 284.6
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.6,
+        "unit_price": 116.72,
+        "line_total": 653.63
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250010",
+    "filename": "INV-20250010.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-14",
+    "due_date": "2025-09-12",
+    "po_number": "PO-88010",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 5741.37,
+    "discount": 0.0,
+    "tax": 1033.45,
+    "shipping": 0.0,
+    "grand_total": 6774.82,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.2,
+        "unit_price": 294.72,
+        "line_total": 648.38
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 7.2,
+        "unit_price": 707.36,
+        "line_total": 5092.99
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250011",
+    "filename": "INV-20250011.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-06",
+    "due_date": "2025-08-05",
+    "po_number": "PO-88011",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2197.17,
+    "discount": 109.86,
+    "tax": 186.76,
+    "shipping": 0.0,
+    "grand_total": 2274.07,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 23111,
+        "unit_price": 0.02,
+        "line_total": 462.22
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 375,
+        "unit_price": 0.03,
+        "line_total": 11.25
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 721,
+        "unit_price": 0.38,
+        "line_total": 273.98
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 12734,
+        "unit_price": 0.09,
+        "line_total": 1146.06
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1687,
+        "unit_price": 0.18,
+        "line_total": 303.66
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250012",
+    "filename": "INV-20250012.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-06-25",
+    "due_date": "2025-07-25",
+    "po_number": "PO-88012",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2116.82,
+    "discount": 105.84,
+    "tax": 179.93,
+    "shipping": 25.0,
+    "grand_total": 2215.91,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 16185,
+        "unit_price": 0.02,
+        "line_total": 323.7
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 12526,
+        "unit_price": 0.09,
+        "line_total": 1127.34
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1563,
+        "unit_price": 0.16,
+        "line_total": 250.08
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 630,
+        "unit_price": 0.03,
+        "line_total": 18.9
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 992,
+        "unit_price": 0.4,
+        "line_total": 396.8
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250013",
+    "filename": "INV-20250013.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-08",
+    "due_date": "2025-08-07",
+    "po_number": "PO-88013",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 15982.91,
+    "discount": 0.0,
+    "tax": 2876.92,
+    "shipping": 250.0,
+    "grand_total": 19109.83,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 14,
+        "unit_price": 149.12,
+        "line_total": 2087.68
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4.1,
+        "unit_price": 1835.76,
+        "line_total": 7526.62
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 8.2,
+        "unit_price": 776.66,
+        "line_total": 6368.61
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250014",
+    "filename": "INV-20250014.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-08",
+    "due_date": "2025-08-07",
+    "po_number": "PO-88014",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 11381.93,
+    "discount": 0.0,
+    "tax": 2048.75,
+    "shipping": 0.0,
+    "grand_total": 13430.68,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.2,
+        "unit_price": 618.56,
+        "line_total": 1360.83
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 5.4,
+        "unit_price": 1855.76,
+        "line_total": 10021.1
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250015",
+    "filename": "INV-20250015.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-09",
+    "due_date": "2025-08-08",
+    "po_number": "N/A",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 12357.6,
+    "discount": 0.0,
+    "tax": 2224.37,
+    "shipping": 50.0,
+    "grand_total": 14631.97,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 14,
+        "unit_price": 146.37,
+        "line_total": 2049.18
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4.5,
+        "unit_price": 1835.06,
+        "line_total": 8257.77
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.3,
+        "unit_price": 621.41,
+        "line_total": 2050.65
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250016",
+    "filename": "INV-20250016.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-17",
+    "due_date": "2025-08-16",
+    "po_number": "PO-88016",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 11939.74,
+    "discount": 0.0,
+    "tax": 2149.15,
+    "shipping": 25.0,
+    "grand_total": 14113.89,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 16,
+        "unit_price": 152.23,
+        "line_total": 2435.68
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 4.2,
+        "unit_price": 593.54,
+        "line_total": 2492.87
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.4,
+        "unit_price": 1806.56,
+        "line_total": 6142.3
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.7,
+        "unit_price": 321.81,
+        "line_total": 868.89
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250017",
+    "filename": "INV-20250017.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-18",
+    "due_date": "2025-09-17",
+    "po_number": "PO-88017",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 971.6,
+    "discount": 0.0,
+    "tax": 82.59,
+    "shipping": 0.0,
+    "grand_total": 1054.19,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 14,
+        "unit_price": 26.89,
+        "line_total": 376.46
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.3,
+        "unit_price": 112.29,
+        "line_total": 595.14
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250018",
+    "filename": "INV-20250018.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-14",
+    "due_date": "2025-08-13",
+    "po_number": "PO-88018",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 19937.33,
+    "discount": 0.0,
+    "tax": 1694.67,
+    "shipping": 25.0,
+    "grand_total": 21657.0,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 16,
+        "unit_price": 424.19,
+        "line_total": 6787.04
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7144.97,
+        "line_total": 7144.97
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.1,
+        "unit_price": 845.82,
+        "line_total": 6005.32
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250019",
+    "filename": "INV-20250019.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-25",
+    "due_date": "2025-07-25",
+    "po_number": "PO-88019",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 9664.58,
+    "discount": 0.0,
+    "tax": 821.49,
+    "shipping": 50.0,
+    "grand_total": 10536.07,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.7,
+        "unit_price": 3515.9,
+        "line_total": 9492.93
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.4,
+        "unit_price": 71.52,
+        "line_total": 171.65
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250020",
+    "filename": "INV-20250020.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-17",
+    "due_date": "2025-09-15",
+    "po_number": "N/A",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 6449.47,
+    "discount": 0.0,
+    "tax": 1160.9,
+    "shipping": 120.0,
+    "grand_total": 7730.37,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.5,
+        "unit_price": 630.35,
+        "line_total": 2206.22
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.7,
+        "unit_price": 744.43,
+        "line_total": 4243.25
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250021",
+    "filename": "INV-20250021.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-23",
+    "due_date": "2025-08-22",
+    "po_number": "PO-88021",
+    "currency": "EUR",
+    "line_item_count": 5,
+    "subtotal": 21041.11,
+    "discount": 0.0,
+    "tax": 3787.4,
+    "shipping": 120.0,
+    "grand_total": 24948.51,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 5,
+        "unit_price": 1917.35,
+        "line_total": 9586.75
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 7.6,
+        "unit_price": 722.74,
+        "line_total": 5492.82
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.8,
+        "unit_price": 595.7,
+        "line_total": 2263.66
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 21,
+        "unit_price": 150.2,
+        "line_total": 3154.2
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 1.7,
+        "unit_price": 319.81,
+        "line_total": 543.68
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250022",
+    "filename": "INV-20250022.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-24",
+    "due_date": "2025-10-23",
+    "po_number": "PO-88022",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 9460.95,
+    "discount": 0.0,
+    "tax": 1702.97,
+    "shipping": 250.0,
+    "grand_total": 11388.92,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 21,
+        "unit_price": 151.77,
+        "line_total": 3187.17
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.7,
+        "unit_price": 628.77,
+        "line_total": 1697.68
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.9,
+        "unit_price": 775.61,
+        "line_total": 4576.1
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250023",
+    "filename": "INV-20250023.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-04",
+    "due_date": "2025-09-02",
+    "po_number": "PO-88023",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 9663.68,
+    "discount": 0.0,
+    "tax": 1739.46,
+    "shipping": 0.0,
+    "grand_total": 11403.14,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.8,
+        "unit_price": 1902.99,
+        "line_total": 7231.36
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 16,
+        "unit_price": 152.02,
+        "line_total": 2432.32
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250024",
+    "filename": "INV-20250024.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-26",
+    "due_date": "2025-08-25",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 9859.08,
+    "discount": 0.0,
+    "tax": 838.02,
+    "shipping": 50.0,
+    "grand_total": 10747.1,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 10,
+        "unit_price": 172.26,
+        "line_total": 1722.6
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 9.3,
+        "unit_price": 874.89,
+        "line_total": 8136.48
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250025",
+    "filename": "INV-20250025.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-25",
+    "due_date": "2025-09-24",
+    "po_number": "PO-88025",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 28738.8,
+    "discount": 0.0,
+    "tax": 2442.8,
+    "shipping": 250.0,
+    "grand_total": 31431.6,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 10,
+        "unit_price": 416.76,
+        "line_total": 4167.6
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7378.66,
+        "line_total": 7378.66
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 8,
+        "unit_price": 181.24,
+        "line_total": 1449.92
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.9,
+        "unit_price": 919.7,
+        "line_total": 7265.63
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.8,
+        "unit_price": 4709.44,
+        "line_total": 8476.99
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250026",
+    "filename": "INV-20250026.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-28",
+    "due_date": "2025-06-28",
+    "po_number": "PO-88026",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 9881.84,
+    "discount": 0.0,
+    "tax": 839.96,
+    "shipping": 120.0,
+    "grand_total": 10841.8,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.5,
+        "unit_price": 430.55,
+        "line_total": 1076.38
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.3,
+        "unit_price": 3355.0,
+        "line_total": 7716.5
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.5,
+        "unit_price": 71.43,
+        "line_total": 178.58
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.7,
+        "unit_price": 279.3,
+        "line_total": 474.81
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.3,
+        "unit_price": 335.05,
+        "line_total": 435.57
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250027",
+    "filename": "INV-20250027.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-07-02",
+    "po_number": "PO-88027",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 7274.96,
+    "discount": 0.0,
+    "tax": 618.37,
+    "shipping": 0.0,
+    "grand_total": 7893.33,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.7,
+        "unit_price": 3554.92,
+        "line_total": 6043.36
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.6,
+        "unit_price": 74.73,
+        "line_total": 269.03
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.2,
+        "unit_price": 437.53,
+        "line_total": 962.57
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250028",
+    "filename": "INV-20250028.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-16",
+    "due_date": "2025-09-15",
+    "po_number": "PO-88028",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1958.28,
+    "discount": 0.0,
+    "tax": 166.45,
+    "shipping": 25.0,
+    "grand_total": 2149.73,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 32,
+        "unit_price": 14.85,
+        "line_total": 475.2
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 10,
+        "unit_price": 27.33,
+        "line_total": 273.3
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.5,
+        "unit_price": 116.58,
+        "line_total": 408.03
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 25,
+        "unit_price": 32.07,
+        "line_total": 801.75
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250029",
+    "filename": "INV-20250029.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-13",
+    "due_date": "2025-08-12",
+    "po_number": "PO-88029",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 24790.61,
+    "discount": 0.0,
+    "tax": 2107.2,
+    "shipping": 120.0,
+    "grand_total": 27017.81,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 9,
+        "unit_price": 183.49,
+        "line_total": 1651.41
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.4,
+        "unit_price": 4638.65,
+        "line_total": 11132.76
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7230.68,
+        "line_total": 7230.68
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 12,
+        "unit_price": 397.98,
+        "line_total": 4775.76
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250030",
+    "filename": "INV-20250030.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-13",
+    "due_date": "2025-09-12",
+    "po_number": "PO-88030",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2332.57,
+    "discount": 0.0,
+    "tax": 198.27,
+    "shipping": 50.0,
+    "grand_total": 2580.84,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 16088,
+        "unit_price": 0.09,
+        "line_total": 1447.92
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1430,
+        "unit_price": 0.17,
+        "line_total": 243.1
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 20022,
+        "unit_price": 0.02,
+        "line_total": 400.44
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 615,
+        "unit_price": 0.37,
+        "line_total": 227.55
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 452,
+        "unit_price": 0.03,
+        "line_total": 13.56
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250031",
+    "filename": "INV-20250031.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-17",
+    "due_date": "2025-08-16",
+    "po_number": "PO-88031",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 11041.34,
+    "discount": 0.0,
+    "tax": 1987.44,
+    "shipping": 50.0,
+    "grand_total": 13078.78,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 12,
+        "unit_price": 143.96,
+        "line_total": 1727.52
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 5.2,
+        "unit_price": 1791.12,
+        "line_total": 9313.82
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250032",
+    "filename": "INV-20250032.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-19",
+    "due_date": "2025-08-18",
+    "po_number": "PO-88032",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 33958.75,
+    "discount": 1697.94,
+    "tax": 2886.49,
+    "shipping": 25.0,
+    "grand_total": 35187.3,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7228.38,
+        "line_total": 7228.38
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 17,
+        "unit_price": 403.85,
+        "line_total": 6865.45
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.3,
+        "unit_price": 4986.4,
+        "line_total": 11468.72
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 9.2,
+        "unit_price": 912.63,
+        "line_total": 8396.2
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250033",
+    "filename": "INV-20250033.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-25",
+    "due_date": "2025-10-24",
+    "po_number": "PO-88033",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 4897.81,
+    "discount": 0.0,
+    "tax": 881.61,
+    "shipping": 0.0,
+    "grand_total": 5779.42,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.1,
+        "unit_price": 302.44,
+        "line_total": 635.12
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.7,
+        "unit_price": 747.84,
+        "line_total": 4262.69
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250034",
+    "filename": "INV-20250034.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-04",
+    "due_date": "2025-07-04",
+    "po_number": "PO-88034",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 28457.49,
+    "discount": 0.0,
+    "tax": 2418.89,
+    "shipping": 250.0,
+    "grand_total": 31126.38,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 8,
+        "unit_price": 183.43,
+        "line_total": 1467.44
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.1,
+        "unit_price": 6913.37,
+        "line_total": 7604.71
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 9.9,
+        "unit_price": 921.18,
+        "line_total": 9119.68
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.2,
+        "unit_price": 4666.21,
+        "line_total": 10265.66
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250035",
+    "filename": "INV-20250035.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-09",
+    "due_date": "2025-06-09",
+    "po_number": "PO-88035",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 8151.93,
+    "discount": 0.0,
+    "tax": 692.91,
+    "shipping": 250.0,
+    "grand_total": 9094.84,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2,
+        "unit_price": 3402.45,
+        "line_total": 6804.9
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.3,
+        "unit_price": 348.59,
+        "line_total": 453.17
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.6,
+        "unit_price": 406.4,
+        "line_total": 650.24
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.2,
+        "unit_price": 76.13,
+        "line_total": 243.62
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250036",
+    "filename": "INV-20250036.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-15",
+    "due_date": "2025-08-15",
+    "po_number": "PO-88036",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 8287.66,
+    "discount": 0.0,
+    "tax": 704.45,
+    "shipping": 25.0,
+    "grand_total": 9017.11,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.6,
+        "unit_price": 272.83,
+        "line_total": 709.36
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.1,
+        "unit_price": 424.63,
+        "line_total": 891.72
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.9,
+        "unit_price": 3287.4,
+        "line_total": 6246.06
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.3,
+        "unit_price": 338.86,
+        "line_total": 440.52
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250037",
+    "filename": "INV-20250037.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-29",
+    "due_date": "2025-09-28",
+    "po_number": "PO-88037",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 25154.25,
+    "discount": 0.0,
+    "tax": 2138.11,
+    "shipping": 0.0,
+    "grand_total": 27292.36,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 8,
+        "unit_price": 183.96,
+        "line_total": 1471.68
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.1,
+        "unit_price": 4975.21,
+        "line_total": 10447.94
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 14,
+        "unit_price": 415.98,
+        "line_total": 5823.72
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7410.91,
+        "line_total": 7410.91
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250038",
+    "filename": "INV-20250038.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-14",
+    "due_date": "2025-10-13",
+    "po_number": "PO-88038",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 9801.1,
+    "discount": 490.06,
+    "tax": 1764.2,
+    "shipping": 25.0,
+    "grand_total": 11100.24,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 15,
+        "unit_price": 144.33,
+        "line_total": 2164.95
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.7,
+        "unit_price": 603.29,
+        "line_total": 1628.88
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 7.2,
+        "unit_price": 726.35,
+        "line_total": 5229.72
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.4,
+        "unit_price": 323.98,
+        "line_total": 777.55
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250039",
+    "filename": "INV-20250039.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-07",
+    "due_date": "2025-09-06",
+    "po_number": "PO-88039",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 25828.95,
+    "discount": 1291.45,
+    "tax": 2195.46,
+    "shipping": 120.0,
+    "grand_total": 26827.96,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.9,
+        "unit_price": 4754.1,
+        "line_total": 9032.79
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 9.6,
+        "unit_price": 856.77,
+        "line_total": 8224.99
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 6879.26,
+        "line_total": 6879.26
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 9,
+        "unit_price": 187.99,
+        "line_total": 1691.91
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250040",
+    "filename": "INV-20250040.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-14",
+    "due_date": "2025-07-14",
+    "po_number": "PO-88040",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 6845.49,
+    "discount": 0.0,
+    "tax": 581.87,
+    "shipping": 250.0,
+    "grand_total": 7677.36,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.6,
+        "unit_price": 3300.04,
+        "line_total": 5280.06
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.1,
+        "unit_price": 282.16,
+        "line_total": 592.54
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.4,
+        "unit_price": 405.37,
+        "line_total": 972.89
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250041",
+    "filename": "INV-20250041.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-24",
+    "due_date": "2025-09-22",
+    "po_number": "PO-88041",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 8080.74,
+    "discount": 0.0,
+    "tax": 1454.53,
+    "shipping": 0.0,
+    "grand_total": 9535.27,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.7,
+        "unit_price": 303.72,
+        "line_total": 820.04
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 18,
+        "unit_price": 143.97,
+        "line_total": 2591.46
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 6.6,
+        "unit_price": 707.46,
+        "line_total": 4669.24
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250042",
+    "filename": "INV-20250042.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-08-10",
+    "po_number": "PO-88042",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 5419.27,
+    "discount": 0.0,
+    "tax": 975.47,
+    "shipping": 50.0,
+    "grand_total": 6444.74,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 4.5,
+        "unit_price": 703.2,
+        "line_total": 3164.4
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2,
+        "unit_price": 312.91,
+        "line_total": 625.82
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.7,
+        "unit_price": 603.35,
+        "line_total": 1629.05
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250043",
+    "filename": "INV-20250043.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-20",
+    "due_date": "2025-10-19",
+    "po_number": "PO-88043",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 9605.99,
+    "discount": 0.0,
+    "tax": 1729.08,
+    "shipping": 250.0,
+    "grand_total": 11585.07,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 14,
+        "unit_price": 139.91,
+        "line_total": 1958.74
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.5,
+        "unit_price": 1783.81,
+        "line_total": 6243.34
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.2,
+        "unit_price": 638.14,
+        "line_total": 1403.91
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250044",
+    "filename": "INV-20250044.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-30",
+    "due_date": "2025-08-29",
+    "po_number": "PO-88044",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 22118.7,
+    "discount": 0.0,
+    "tax": 1880.09,
+    "shipping": 250.0,
+    "grand_total": 24348.79,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7270.59,
+        "line_total": 7270.59
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 16,
+        "unit_price": 419.62,
+        "line_total": 6713.92
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 11,
+        "unit_price": 171.47,
+        "line_total": 1886.17
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.9,
+        "unit_price": 905.51,
+        "line_total": 6248.02
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250045",
+    "filename": "INV-20250045.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-23",
+    "due_date": "2025-07-23",
+    "po_number": "PO-88045",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 33871.28,
+    "discount": 0.0,
+    "tax": 2879.06,
+    "shipping": 120.0,
+    "grand_total": 36870.34,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 11,
+        "unit_price": 179.85,
+        "line_total": 1978.35
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7090.53,
+        "line_total": 7090.53
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.5,
+        "unit_price": 905.14,
+        "line_total": 6788.55
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.6,
+        "unit_price": 4767.45,
+        "line_total": 12395.37
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 14,
+        "unit_price": 401.32,
+        "line_total": 5618.48
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250046",
+    "filename": "INV-20250046.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-03",
+    "due_date": "2025-07-03",
+    "po_number": "PO-88046",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 9115.13,
+    "discount": 0.0,
+    "tax": 774.79,
+    "shipping": 25.0,
+    "grand_total": 9914.92,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.3,
+        "unit_price": 3464.69,
+        "line_total": 7968.79
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 339.07,
+        "line_total": 339.07
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.9,
+        "unit_price": 287.18,
+        "line_total": 545.64
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.4,
+        "unit_price": 76.95,
+        "line_total": 261.63
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250047",
+    "filename": "INV-20250047.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-29",
+    "due_date": "2025-09-28",
+    "po_number": "PO-88047",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 32232.28,
+    "discount": 0.0,
+    "tax": 2739.74,
+    "shipping": 50.0,
+    "grand_total": 35022.02,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.8,
+        "unit_price": 4614.13,
+        "line_total": 8305.43
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 10,
+        "unit_price": 175.04,
+        "line_total": 1750.4
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 15,
+        "unit_price": 394.15,
+        "line_total": 5912.25
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.4,
+        "unit_price": 7306.35,
+        "line_total": 10228.89
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.5,
+        "unit_price": 928.51,
+        "line_total": 6035.31
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250048",
+    "filename": "INV-20250048.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-07-02",
+    "po_number": "PO-88048",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 10763.48,
+    "discount": 0.0,
+    "tax": 914.9,
+    "shipping": 120.0,
+    "grand_total": 11798.38,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.9,
+        "unit_price": 73.32,
+        "line_total": 285.95
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.5,
+        "unit_price": 416.43,
+        "line_total": 1041.08
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.4,
+        "unit_price": 350.27,
+        "line_total": 490.38
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.5,
+        "unit_price": 3375.08,
+        "line_total": 8437.7
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.8,
+        "unit_price": 282.43,
+        "line_total": 508.37
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250049",
+    "filename": "INV-20250049.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-10",
+    "due_date": "2025-08-10",
+    "po_number": "PO-88049",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 10649.32,
+    "discount": 0.0,
+    "tax": 905.19,
+    "shipping": 120.0,
+    "grand_total": 11674.51,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 359.64,
+        "line_total": 359.64
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.5,
+        "unit_price": 286.85,
+        "line_total": 430.28
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.4,
+        "unit_price": 3557.44,
+        "line_total": 8537.86
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.9,
+        "unit_price": 76.23,
+        "line_total": 221.07
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.5,
+        "unit_price": 440.19,
+        "line_total": 1100.47
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250050",
+    "filename": "INV-20250050.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-13",
+    "due_date": "2025-07-13",
+    "po_number": "PO-88050",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2587.43,
+    "discount": 0.0,
+    "tax": 219.93,
+    "shipping": 250.0,
+    "grand_total": 3057.36,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 20,
+        "unit_price": 50.78,
+        "line_total": 1015.6
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 18,
+        "unit_price": 14.91,
+        "line_total": 268.38
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 9,
+        "unit_price": 28.35,
+        "line_total": 255.15
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.9,
+        "unit_price": 110.17,
+        "line_total": 429.66
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 19,
+        "unit_price": 32.56,
+        "line_total": 618.64
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250051",
+    "filename": "INV-20250051.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-05",
+    "due_date": "2025-06-05",
+    "po_number": "PO-88051",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1742.53,
+    "discount": 0.0,
+    "tax": 148.12,
+    "shipping": 0.0,
+    "grand_total": 1890.65,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.8,
+        "unit_price": 430.36,
+        "line_total": 1205.01
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2,
+        "unit_price": 268.76,
+        "line_total": 537.52
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250052",
+    "filename": "INV-20250052.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-06-08",
+    "due_date": "2025-07-08",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 795.48,
+    "discount": 0.0,
+    "tax": 67.62,
+    "shipping": 120.0,
+    "grand_total": 983.1,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 627,
+        "unit_price": 0.38,
+        "line_total": 238.26
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 530,
+        "unit_price": 0.03,
+        "line_total": 15.9
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 15217,
+        "unit_price": 0.02,
+        "line_total": 304.34
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1394,
+        "unit_price": 0.17,
+        "line_total": 236.98
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250053",
+    "filename": "INV-20250053.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-29",
+    "due_date": "2025-07-29",
+    "po_number": "PO-88053",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 7269.05,
+    "discount": 0.0,
+    "tax": 617.87,
+    "shipping": 120.0,
+    "grand_total": 8006.92,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.5,
+        "unit_price": 3603.61,
+        "line_total": 5405.41
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.4,
+        "unit_price": 342.97,
+        "line_total": 480.16
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.7,
+        "unit_price": 427.99,
+        "line_total": 1155.57
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.1,
+        "unit_price": 73.52,
+        "line_total": 227.91
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250054",
+    "filename": "INV-20250054.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-13",
+    "due_date": "2025-08-13",
+    "po_number": "PO-88054",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 10074.31,
+    "discount": 0.0,
+    "tax": 856.32,
+    "shipping": 50.0,
+    "grand_total": 10980.63,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.8,
+        "unit_price": 281.85,
+        "line_total": 507.33
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.4,
+        "unit_price": 3534.41,
+        "line_total": 8482.58
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.2,
+        "unit_price": 75.8,
+        "line_total": 166.76
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.1,
+        "unit_price": 436.97,
+        "line_total": 917.64
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250055",
+    "filename": "INV-20250055.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-25",
+    "due_date": "2025-07-25",
+    "po_number": "PO-88055",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 29350.6,
+    "discount": 0.0,
+    "tax": 2494.8,
+    "shipping": 25.0,
+    "grand_total": 31870.4,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.3,
+        "unit_price": 884.73,
+        "line_total": 6458.53
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.2,
+        "unit_price": 4962.69,
+        "line_total": 10917.92
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 9,
+        "unit_price": 401.6,
+        "line_total": 3614.4
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.2,
+        "unit_price": 6966.46,
+        "line_total": 8359.75
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250056",
+    "filename": "INV-20250056.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-05",
+    "due_date": "2025-08-04",
+    "po_number": "PO-88056",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 19545.86,
+    "discount": 0.0,
+    "tax": 1661.4,
+    "shipping": 120.0,
+    "grand_total": 21327.26,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 15,
+        "unit_price": 403.39,
+        "line_total": 6050.85
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7533.28,
+        "line_total": 7533.28
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.4,
+        "unit_price": 931.52,
+        "line_total": 5961.73
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250057",
+    "filename": "INV-20250057.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-21",
+    "due_date": "2025-08-20",
+    "po_number": "PO-88057",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 16254.4,
+    "discount": 812.72,
+    "tax": 1381.62,
+    "shipping": 50.0,
+    "grand_total": 16873.3,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 12,
+        "unit_price": 417.09,
+        "line_total": 5005.08
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.3,
+        "unit_price": 4891.01,
+        "line_total": 11249.32
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250058",
+    "filename": "INV-20250058.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-11",
+    "due_date": "2025-09-10",
+    "po_number": "PO-88058",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 846.99,
+    "discount": 42.35,
+    "tax": 71.99,
+    "shipping": 0.0,
+    "grand_total": 876.63,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 515,
+        "unit_price": 0.03,
+        "line_total": 15.45
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 22029,
+        "unit_price": 0.02,
+        "line_total": 440.58
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 563,
+        "unit_price": 0.36,
+        "line_total": 202.68
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1046,
+        "unit_price": 0.18,
+        "line_total": 188.28
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250059",
+    "filename": "INV-20250059.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-18",
+    "due_date": "2025-09-16",
+    "po_number": "PO-88059",
+    "currency": "EUR",
+    "line_item_count": 5,
+    "subtotal": 15790.66,
+    "discount": 789.53,
+    "tax": 2842.32,
+    "shipping": 50.0,
+    "grand_total": 17893.45,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.3,
+        "unit_price": 323.61,
+        "line_total": 744.3
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.4,
+        "unit_price": 754.08,
+        "line_total": 4072.03
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 14,
+        "unit_price": 144.2,
+        "line_total": 2018.8
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.5,
+        "unit_price": 1824.6,
+        "line_total": 6386.1
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 4.2,
+        "unit_price": 611.77,
+        "line_total": 2569.43
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250060",
+    "filename": "INV-20250060.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-29",
+    "due_date": "2025-08-28",
+    "po_number": "PO-88060",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 612.95,
+    "discount": 30.65,
+    "tax": 52.1,
+    "shipping": 25.0,
+    "grand_total": 659.4,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 13605,
+        "unit_price": 0.02,
+        "line_total": 272.1
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 2005,
+        "unit_price": 0.17,
+        "line_total": 340.85
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250061",
+    "filename": "INV-20250061.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-30",
+    "due_date": "2025-08-29",
+    "po_number": "PO-88061",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 18069.96,
+    "discount": 0.0,
+    "tax": 3252.59,
+    "shipping": 250.0,
+    "grand_total": 21572.55,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 8.3,
+        "unit_price": 742.98,
+        "line_total": 6166.73
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 5,
+        "unit_price": 1777.84,
+        "line_total": 8889.2
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.6,
+        "unit_price": 298.59,
+        "line_total": 776.33
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 15,
+        "unit_price": 149.18,
+        "line_total": 2237.7
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250062",
+    "filename": "INV-20250062.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-24",
+    "due_date": "2025-08-23",
+    "po_number": "MISSING_PO",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1354.84,
+    "discount": 0.0,
+    "tax": 115.16,
+    "shipping": 25.0,
+    "grand_total": 1495.0,
+    "is_anomaly": true,
+    "anomaly_type": "MISSING_PURCHASE_ORDER",
+    "line_items": [
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1460,
+        "unit_price": 0.17,
+        "line_total": 248.2
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 13833,
+        "unit_price": 0.08,
+        "line_total": 1106.64
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250063",
+    "filename": "INV-20250063.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-22",
+    "due_date": "2025-09-21",
+    "po_number": "PO-88063",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1196.05,
+    "discount": 59.8,
+    "tax": 101.66,
+    "shipping": 120.0,
+    "grand_total": 1357.91,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 19,
+        "unit_price": 48.14,
+        "line_total": 914.66
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 19,
+        "unit_price": 14.81,
+        "line_total": 281.39
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250064",
+    "filename": "INV-20250064.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-17",
+    "due_date": "2025-07-17",
+    "po_number": "PO-88064",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1935.77,
+    "discount": 0.0,
+    "tax": 164.54,
+    "shipping": 25.0,
+    "grand_total": 2125.31,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 10,
+        "unit_price": 28.3,
+        "line_total": 283.0
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.1,
+        "unit_price": 117.32,
+        "line_total": 363.69
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 26,
+        "unit_price": 32.48,
+        "line_total": 844.48
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 30,
+        "unit_price": 14.82,
+        "line_total": 444.6
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250065",
+    "filename": "INV-20250065.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-29",
+    "due_date": "2025-07-29",
+    "po_number": "PO-88065",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 7508.31,
+    "discount": 375.42,
+    "tax": 638.21,
+    "shipping": 250.0,
+    "grand_total": 8021.1,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.2,
+        "unit_price": 345.6,
+        "line_total": 414.72
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.6,
+        "unit_price": 3595.93,
+        "line_total": 5753.49
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.5,
+        "unit_price": 433.93,
+        "line_total": 650.89
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.5,
+        "unit_price": 268.7,
+        "line_total": 403.05
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.7,
+        "unit_price": 77.34,
+        "line_total": 286.16
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250066",
+    "filename": "INV-20250066.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-16",
+    "due_date": "2025-07-16",
+    "po_number": "PO-88066",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2442.85,
+    "discount": 0.0,
+    "tax": 207.64,
+    "shipping": 250.0,
+    "grand_total": 2900.49,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.5,
+        "unit_price": 113.29,
+        "line_total": 509.81
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 27,
+        "unit_price": 14.08,
+        "line_total": 380.16
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 12,
+        "unit_price": 27.23,
+        "line_total": 326.76
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 12,
+        "unit_price": 50.18,
+        "line_total": 602.16
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 19,
+        "unit_price": 32.84,
+        "line_total": 623.96
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250067",
+    "filename": "INV-20250067.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-19",
+    "due_date": "2025-09-18",
+    "po_number": "PO-88067",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 778.85,
+    "discount": 38.94,
+    "tax": 66.2,
+    "shipping": 50.0,
+    "grand_total": 856.11,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 7,
+        "unit_price": 27.37,
+        "line_total": 191.59
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.9,
+        "unit_price": 119.85,
+        "line_total": 587.26
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250068",
+    "filename": "INV-20250068.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-09",
+    "due_date": "2025-07-09",
+    "po_number": "PO-88068",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1454.83,
+    "discount": 0.0,
+    "tax": 123.66,
+    "shipping": 250.0,
+    "grand_total": 1828.49,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 16,
+        "unit_price": 47.9,
+        "line_total": 766.4
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 10,
+        "unit_price": 27.04,
+        "line_total": 270.4
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.7,
+        "unit_price": 112.98,
+        "line_total": 418.03
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250069",
+    "filename": "INV-20250069.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-19",
+    "due_date": "2025-10-18",
+    "po_number": "PO-88069",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 9433.67,
+    "discount": 0.0,
+    "tax": 1698.06,
+    "shipping": 25.0,
+    "grand_total": 11156.73,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4,
+        "unit_price": 1835.94,
+        "line_total": 7343.76
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.4,
+        "unit_price": 614.68,
+        "line_total": 2089.91
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250070",
+    "filename": "INV-20250070.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-26",
+    "due_date": "2025-08-26",
+    "po_number": "PO-88070",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 10863.61,
+    "discount": 0.0,
+    "tax": 923.41,
+    "shipping": 25.0,
+    "grand_total": 11812.02,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 4.2,
+        "unit_price": 71.66,
+        "line_total": 300.97
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.7,
+        "unit_price": 292.47,
+        "line_total": 497.2
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.5,
+        "unit_price": 3541.14,
+        "line_total": 8852.85
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 336.7,
+        "line_total": 336.7
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.1,
+        "unit_price": 417.09,
+        "line_total": 875.89
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250071",
+    "filename": "INV-20250071.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-25",
+    "due_date": "2025-09-24",
+    "po_number": "PO-88071",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1737.75,
+    "discount": 86.89,
+    "tax": 147.71,
+    "shipping": 120.0,
+    "grand_total": 1918.57,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 48.3,
+        "line_total": 724.5
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 18,
+        "unit_price": 14.23,
+        "line_total": 256.14
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4,
+        "unit_price": 113.9,
+        "line_total": 455.6
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 11,
+        "unit_price": 27.41,
+        "line_total": 301.51
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250072",
+    "filename": "INV-20250072.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-28",
+    "due_date": "2025-09-27",
+    "po_number": "PO-88072",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1868.31,
+    "discount": 0.0,
+    "tax": 158.81,
+    "shipping": 0.0,
+    "grand_total": 2027.12,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 48.02,
+        "line_total": 720.3
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 18,
+        "unit_price": 15.04,
+        "line_total": 270.72
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 12,
+        "unit_price": 27.22,
+        "line_total": 326.64
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5,
+        "unit_price": 110.13,
+        "line_total": 550.65
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250073",
+    "filename": "INV-20250073.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-22",
+    "due_date": "2025-09-21",
+    "po_number": "PO-88073",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 21512.61,
+    "discount": 0.0,
+    "tax": 1828.57,
+    "shipping": 120.0,
+    "grand_total": 23461.18,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7,
+        "unit_price": 860.94,
+        "line_total": 6026.58
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.6,
+        "unit_price": 4975.69,
+        "line_total": 7961.1
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7524.93,
+        "line_total": 7524.93
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250074",
+    "filename": "INV-20250074.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-12",
+    "due_date": "2025-09-11",
+    "po_number": "PO-88074",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2298.08,
+    "discount": 0.0,
+    "tax": 195.34,
+    "shipping": 50.0,
+    "grand_total": 2543.42,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.1,
+        "unit_price": 116.51,
+        "line_total": 477.69
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 25,
+        "unit_price": 32.29,
+        "line_total": 807.25
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 23,
+        "unit_price": 13.88,
+        "line_total": 319.24
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 46.26,
+        "line_total": 693.9
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250075",
+    "filename": "INV-20250075.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-04",
+    "due_date": "2025-09-03",
+    "po_number": "PO-88075",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2375.76,
+    "discount": 0.0,
+    "tax": 201.94,
+    "shipping": 120.0,
+    "grand_total": 2697.7,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 13931,
+        "unit_price": 0.09,
+        "line_total": 1253.79
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1973,
+        "unit_price": 0.17,
+        "line_total": 335.41
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 23452,
+        "unit_price": 0.02,
+        "line_total": 469.04
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 624,
+        "unit_price": 0.03,
+        "line_total": 18.72
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 830,
+        "unit_price": 0.36,
+        "line_total": 298.8
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250076",
+    "filename": "INV-20250076.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-18",
+    "due_date": "2025-08-17",
+    "po_number": "PO-88076",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2236.13,
+    "discount": 0.0,
+    "tax": 190.07,
+    "shipping": 250.0,
+    "grand_total": 2676.2,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 30,
+        "unit_price": 14.71,
+        "line_total": 441.3
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 7,
+        "unit_price": 26.86,
+        "line_total": 188.02
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 23,
+        "unit_price": 31.31,
+        "line_total": 720.13
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 18,
+        "unit_price": 49.26,
+        "line_total": 886.68
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250077",
+    "filename": "INV-20250077.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-15",
+    "due_date": "2025-08-14",
+    "po_number": "PO-88077",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2587.51,
+    "discount": 129.38,
+    "tax": 219.94,
+    "shipping": 250.0,
+    "grand_total": 2928.07,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 22,
+        "unit_price": 14.32,
+        "line_total": 315.04
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 25,
+        "unit_price": 33.0,
+        "line_total": 825.0
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.7,
+        "unit_price": 118.78,
+        "line_total": 558.27
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 18,
+        "unit_price": 49.4,
+        "line_total": 889.2
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250078",
+    "filename": "INV-20250078.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-17",
+    "due_date": "2025-08-16",
+    "po_number": "PO-88078",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1732.22,
+    "discount": 86.61,
+    "tax": 147.24,
+    "shipping": 250.0,
+    "grand_total": 2042.85,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 17,
+        "unit_price": 33.6,
+        "line_total": 571.2
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 8,
+        "unit_price": 27.43,
+        "line_total": 219.44
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 30,
+        "unit_price": 14.51,
+        "line_total": 435.3
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.3,
+        "unit_price": 117.74,
+        "line_total": 506.28
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250079",
+    "filename": "INV-20250079.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-19",
+    "due_date": "2025-08-18",
+    "po_number": "PO-88079",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1515.51,
+    "discount": 0.0,
+    "tax": 128.82,
+    "shipping": 25.0,
+    "grand_total": 1669.33,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 25,
+        "unit_price": 32.99,
+        "line_total": 824.75
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 8,
+        "unit_price": 27.83,
+        "line_total": 222.64
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4,
+        "unit_price": 117.03,
+        "line_total": 468.12
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250080",
+    "filename": "INV-20250080.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-01",
+    "due_date": "2025-07-01",
+    "po_number": "PO-88000",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2134.5,
+    "discount": 106.73,
+    "tax": 181.43,
+    "shipping": 50.0,
+    "grand_total": 2259.2,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 342.36,
+        "line_total": 342.36
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.9,
+        "unit_price": 421.15,
+        "line_total": 800.18
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 4.1,
+        "unit_price": 77.38,
+        "line_total": 317.26
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.5,
+        "unit_price": 269.88,
+        "line_total": 674.7
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250081",
+    "filename": "INV-20250081.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-14",
+    "due_date": "2025-07-14",
+    "po_number": "PO-88001",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 18643.39,
+    "discount": 932.17,
+    "tax": 1584.69,
+    "shipping": 120.0,
+    "grand_total": 19415.91,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 15,
+        "unit_price": 400.68,
+        "line_total": 6010.2
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.7,
+        "unit_price": 4678.96,
+        "line_total": 12633.19
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250082",
+    "filename": "INV-20250082.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-04",
+    "due_date": "2025-06-04",
+    "po_number": "PO-88002",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 7995.03,
+    "discount": 0.0,
+    "tax": 679.58,
+    "shipping": 120.0,
+    "grand_total": 8794.61,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.9,
+        "unit_price": 3305.65,
+        "line_total": 6280.73
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 343.65,
+        "line_total": 343.65
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.5,
+        "unit_price": 286.01,
+        "line_total": 429.01
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.9,
+        "unit_price": 405.13,
+        "line_total": 769.75
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.2,
+        "unit_price": 78.13,
+        "line_total": 171.89
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250083",
+    "filename": "INV-20250083.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-01",
+    "due_date": "2025-06-01",
+    "po_number": "PO-88003",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 6423.68,
+    "discount": 321.18,
+    "tax": 546.01,
+    "shipping": 120.0,
+    "grand_total": 6768.51,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.7,
+        "unit_price": 3329.08,
+        "line_total": 5659.44
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.7,
+        "unit_price": 283.05,
+        "line_total": 764.24
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250084",
+    "filename": "INV-20250084.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-01",
+    "due_date": "2025-07-31",
+    "po_number": "PO-88004",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 30042.63,
+    "discount": 0.0,
+    "tax": 2553.62,
+    "shipping": 0.0,
+    "grand_total": 32596.25,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 11,
+        "unit_price": 171.3,
+        "line_total": 1884.3
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.1,
+        "unit_price": 7014.2,
+        "line_total": 7715.62
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.6,
+        "unit_price": 4815.68,
+        "line_total": 7705.09
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 14,
+        "unit_price": 399.36,
+        "line_total": 5591.04
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.9,
+        "unit_price": 904.63,
+        "line_total": 7146.58
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250085",
+    "filename": "INV-20250085.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-04",
+    "due_date": "2025-09-03",
+    "po_number": "PO-88005",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 545.02,
+    "discount": 0.0,
+    "tax": 46.33,
+    "shipping": 50.0,
+    "grand_total": 641.35,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 18,
+        "unit_price": 14.34,
+        "line_total": 258.12
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 10,
+        "unit_price": 28.69,
+        "line_total": 286.9
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250086",
+    "filename": "INV-20250086.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-13",
+    "due_date": "2025-08-12",
+    "po_number": "PO-88006",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1964.82,
+    "discount": 0.0,
+    "tax": 167.01,
+    "shipping": 25.0,
+    "grand_total": 2156.83,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1349,
+        "unit_price": 0.17,
+        "line_total": 229.33
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 923,
+        "unit_price": 0.39,
+        "line_total": 359.97
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 17194,
+        "unit_price": 0.08,
+        "line_total": 1375.52
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250087",
+    "filename": "INV-20250087.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-26",
+    "due_date": "2025-06-26",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 7859.28,
+    "discount": 0.0,
+    "tax": 668.04,
+    "shipping": 120.0,
+    "grand_total": 8647.32,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.8,
+        "unit_price": 412.02,
+        "line_total": 741.64
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2,
+        "unit_price": 3558.82,
+        "line_total": 7117.64
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250088",
+    "filename": "INV-20250088.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-07",
+    "due_date": "2025-08-06",
+    "po_number": "PO-88008",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 19052.52,
+    "discount": 0.0,
+    "tax": 3429.45,
+    "shipping": 250.0,
+    "grand_total": 22731.97,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 4,
+        "unit_price": 635.09,
+        "line_total": 2540.36
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 5.3,
+        "unit_price": 1829.03,
+        "line_total": 9693.86
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 8.3,
+        "unit_price": 739.72,
+        "line_total": 6139.68
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.1,
+        "unit_price": 323.15,
+        "line_total": 678.62
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250089",
+    "filename": "INV-20250089.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-17",
+    "due_date": "2025-08-17",
+    "po_number": "MISSING_PO",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1645.21,
+    "discount": 0.0,
+    "tax": 139.84,
+    "shipping": 120.0,
+    "grand_total": 1905.05,
+    "is_anomaly": true,
+    "anomaly_type": "MISSING_PURCHASE_ORDER",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.3,
+        "unit_price": 73.71,
+        "line_total": 169.53
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.8,
+        "unit_price": 278.49,
+        "line_total": 501.28
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.4,
+        "unit_price": 406.0,
+        "line_total": 974.4
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250090",
+    "filename": "INV-20250090.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-26",
+    "due_date": "2025-08-25",
+    "po_number": "PO-88010",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 24380.36,
+    "discount": 0.0,
+    "tax": 2072.33,
+    "shipping": 0.0,
+    "grand_total": 26452.69,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.9,
+        "unit_price": 4996.03,
+        "line_total": 9492.46
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 12,
+        "unit_price": 188.15,
+        "line_total": 2257.8
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 10,
+        "unit_price": 414.41,
+        "line_total": 4144.1
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 10,
+        "unit_price": 848.6,
+        "line_total": 8486.0
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250091",
+    "filename": "INV-20250091.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-12",
+    "due_date": "2025-09-11",
+    "po_number": "PO-88011",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 9290.22,
+    "discount": 464.51,
+    "tax": 789.67,
+    "shipping": 250.0,
+    "grand_total": 9865.38,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 12,
+        "unit_price": 188.08,
+        "line_total": 2256.96
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 7.7,
+        "unit_price": 913.41,
+        "line_total": 7033.26
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250092",
+    "filename": "INV-20250092.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-08-01",
+    "po_number": "PO-88012",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 17628.46,
+    "discount": 0.0,
+    "tax": 1498.42,
+    "shipping": 50.0,
+    "grand_total": 19176.88,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.1,
+        "unit_price": 4795.19,
+        "line_total": 10069.9
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 8.7,
+        "unit_price": 868.8,
+        "line_total": 7558.56
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250093",
+    "filename": "INV-20250093.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-02",
+    "due_date": "2025-09-01",
+    "po_number": "PO-88013",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1717.69,
+    "discount": 0.0,
+    "tax": 146.0,
+    "shipping": 50.0,
+    "grand_total": 1913.69,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 50.43,
+        "line_total": 756.45
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 20,
+        "unit_price": 30.68,
+        "line_total": 613.6
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 12,
+        "unit_price": 28.97,
+        "line_total": 347.64
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250094",
+    "filename": "INV-20250094.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-09",
+    "due_date": "2025-08-08",
+    "po_number": "PO-88014",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1487.7,
+    "discount": 0.0,
+    "tax": 126.45,
+    "shipping": 250.0,
+    "grand_total": 1864.15,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 17,
+        "unit_price": 33.55,
+        "line_total": 570.35
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5,
+        "unit_price": 111.97,
+        "line_total": 559.85
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 25,
+        "unit_price": 14.3,
+        "line_total": 357.5
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250095",
+    "filename": "INV-20250095.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-12",
+    "due_date": "2025-07-12",
+    "po_number": "PO-88015",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1045.25,
+    "discount": 52.26,
+    "tax": 88.85,
+    "shipping": 250.0,
+    "grand_total": 1331.84,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.6,
+        "unit_price": 117.52,
+        "line_total": 658.11
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 26,
+        "unit_price": 14.89,
+        "line_total": 387.14
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250096",
+    "filename": "INV-20250096.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-27",
+    "due_date": "2025-09-26",
+    "po_number": "PO-88016",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1960.47,
+    "discount": 0.0,
+    "tax": 166.64,
+    "shipping": 250.0,
+    "grand_total": 2377.11,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 19462,
+        "unit_price": 0.02,
+        "line_total": 389.24
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 577,
+        "unit_price": 0.03,
+        "line_total": 17.31
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1315,
+        "unit_price": 0.16,
+        "line_total": 210.4
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 16794,
+        "unit_price": 0.08,
+        "line_total": 1343.52
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250097",
+    "filename": "INV-20250097.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-10",
+    "due_date": "2025-09-09",
+    "po_number": "PO-88017",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 33427.52,
+    "discount": 1671.38,
+    "tax": 2841.34,
+    "shipping": 250.0,
+    "grand_total": 34847.48,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 8.4,
+        "unit_price": 860.51,
+        "line_total": 7228.28
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 16,
+        "unit_price": 395.82,
+        "line_total": 6333.12
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.2,
+        "unit_price": 7358.86,
+        "line_total": 8830.63
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 2.2,
+        "unit_price": 5016.13,
+        "line_total": 11035.49
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250098",
+    "filename": "INV-20250098.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-08-22",
+    "due_date": "2025-09-21",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1975.45,
+    "discount": 0.0,
+    "tax": 167.91,
+    "shipping": 0.0,
+    "grand_total": 2143.36,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 19400,
+        "unit_price": 0.02,
+        "line_total": 388.0
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 11194,
+        "unit_price": 0.09,
+        "line_total": 1007.46
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 747,
+        "unit_price": 0.39,
+        "line_total": 291.33
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1698,
+        "unit_price": 0.17,
+        "line_total": 288.66
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250099",
+    "filename": "INV-20250099.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-27",
+    "due_date": "2025-06-27",
+    "po_number": "PO-88019",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2266.8,
+    "discount": 0.0,
+    "tax": 192.68,
+    "shipping": 50.0,
+    "grand_total": 2509.48,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.6,
+        "unit_price": 77.71,
+        "line_total": 279.76
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.8,
+        "unit_price": 404.49,
+        "line_total": 1132.57
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 352.16,
+        "line_total": 352.16
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.8,
+        "unit_price": 279.06,
+        "line_total": 502.31
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250100",
+    "filename": "INV-20250100.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-20",
+    "due_date": "2025-08-19",
+    "po_number": "PO-88020",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2088.93,
+    "discount": 104.45,
+    "tax": 177.56,
+    "shipping": 50.0,
+    "grand_total": 2212.04,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 22832,
+        "unit_price": 0.02,
+        "line_total": 456.64
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 477,
+        "unit_price": 0.03,
+        "line_total": 14.31
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 11358,
+        "unit_price": 0.08,
+        "line_total": 908.64
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 980,
+        "unit_price": 0.38,
+        "line_total": 372.4
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1982,
+        "unit_price": 0.17,
+        "line_total": 336.94
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250101",
+    "filename": "INV-20250101.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-23",
+    "due_date": "2025-09-22",
+    "po_number": "PO-88021",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2653.91,
+    "discount": 0.0,
+    "tax": 225.58,
+    "shipping": 250.0,
+    "grand_total": 3129.49,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.3,
+        "unit_price": 117.62,
+        "line_total": 623.39
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 19,
+        "unit_price": 47.85,
+        "line_total": 909.15
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 24,
+        "unit_price": 14.6,
+        "line_total": 350.4
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 17,
+        "unit_price": 32.17,
+        "line_total": 546.89
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 8,
+        "unit_price": 28.01,
+        "line_total": 224.08
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250102",
+    "filename": "INV-20250102.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-13",
+    "due_date": "2025-07-13",
+    "po_number": "PO-88022",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2451.23,
+    "discount": 0.0,
+    "tax": 208.35,
+    "shipping": 50.0,
+    "grand_total": 2709.58,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.4,
+        "unit_price": 115.1,
+        "line_total": 391.34
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 11,
+        "unit_price": 26.73,
+        "line_total": 294.03
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 19,
+        "unit_price": 14.26,
+        "line_total": 270.94
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 21,
+        "unit_price": 31.86,
+        "line_total": 669.06
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 17,
+        "unit_price": 48.58,
+        "line_total": 825.86
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250103",
+    "filename": "INV-20250103.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-09",
+    "due_date": "2025-07-09",
+    "po_number": "PO-88023",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2283.01,
+    "discount": 0.0,
+    "tax": 194.06,
+    "shipping": 0.0,
+    "grand_total": 2477.07,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.1,
+        "unit_price": 71.37,
+        "line_total": 221.25
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 336.34,
+        "line_total": 336.34
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2,
+        "unit_price": 274.61,
+        "line_total": 549.22
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.7,
+        "unit_price": 435.63,
+        "line_total": 1176.2
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250104",
+    "filename": "INV-20250104.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-07",
+    "due_date": "2025-07-07",
+    "po_number": "PO-88024",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2425.67,
+    "discount": 0.0,
+    "tax": 206.18,
+    "shipping": 0.0,
+    "grand_total": 2631.85,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 22,
+        "unit_price": 32.64,
+        "line_total": 718.08
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 20,
+        "unit_price": 14.41,
+        "line_total": 288.2
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 48.08,
+        "line_total": 721.2
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.4,
+        "unit_price": 115.02,
+        "line_total": 391.07
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 11,
+        "unit_price": 27.92,
+        "line_total": 307.12
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250105",
+    "filename": "INV-20250105.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-24",
+    "due_date": "2025-09-23",
+    "po_number": "PO-88025",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2732.19,
+    "discount": 0.0,
+    "tax": 232.24,
+    "shipping": 250.0,
+    "grand_total": 3214.43,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 13,
+        "unit_price": 27.56,
+        "line_total": 358.28
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 23,
+        "unit_price": 14.89,
+        "line_total": 342.47
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 24,
+        "unit_price": 32.46,
+        "line_total": 779.04
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 18,
+        "unit_price": 49.03,
+        "line_total": 882.54
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.3,
+        "unit_price": 112.08,
+        "line_total": 369.86
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250106",
+    "filename": "INV-20250106.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-30",
+    "due_date": "2025-09-29",
+    "po_number": "PO-88026",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 19228.95,
+    "discount": 0.0,
+    "tax": 1634.46,
+    "shipping": 120.0,
+    "grand_total": 20983.41,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7512.26,
+        "line_total": 7512.26
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 15,
+        "unit_price": 400.71,
+        "line_total": 6010.65
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.3,
+        "unit_price": 905.72,
+        "line_total": 5706.04
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250107",
+    "filename": "INV-20250107.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-19",
+    "due_date": "2025-07-19",
+    "po_number": "PO-88027",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 23459.64,
+    "discount": 1172.98,
+    "tax": 1994.07,
+    "shipping": 25.0,
+    "grand_total": 24305.73,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.9,
+        "unit_price": 4822.05,
+        "line_total": 9161.9
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 11,
+        "unit_price": 409.14,
+        "line_total": 4500.54
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7227.78,
+        "line_total": 7227.78
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 14,
+        "unit_price": 183.53,
+        "line_total": 2569.42
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250108",
+    "filename": "INV-20250108.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-25",
+    "due_date": "2025-10-24",
+    "po_number": "PO-88028",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 11954.18,
+    "discount": 0.0,
+    "tax": 2151.75,
+    "shipping": 25.0,
+    "grand_total": 14130.93,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.9,
+        "unit_price": 756.08,
+        "line_total": 4460.87
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.1,
+        "unit_price": 1900.09,
+        "line_total": 5890.28
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 11,
+        "unit_price": 145.73,
+        "line_total": 1603.03
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250109",
+    "filename": "INV-20250109.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-26",
+    "due_date": "2025-06-26",
+    "po_number": "MISSING_PO",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 10423.98,
+    "discount": 0.0,
+    "tax": 886.04,
+    "shipping": 25.0,
+    "grand_total": 11335.02,
+    "is_anomaly": true,
+    "anomaly_type": "MISSING_PURCHASE_ORDER",
+    "line_items": [
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.7,
+        "unit_price": 268.5,
+        "line_total": 724.95
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.3,
+        "unit_price": 75.26,
+        "line_total": 248.36
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.2,
+        "unit_price": 365.28,
+        "line_total": 438.34
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.7,
+        "unit_price": 3337.9,
+        "line_total": 9012.33
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250110",
+    "filename": "INV-20250110.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-24",
+    "due_date": "2025-06-24",
+    "po_number": "PO-88030",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 10663.62,
+    "discount": 533.18,
+    "tax": 906.41,
+    "shipping": 50.0,
+    "grand_total": 11086.85,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.7,
+        "unit_price": 3393.09,
+        "line_total": 9161.34
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.1,
+        "unit_price": 76.06,
+        "line_total": 235.79
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.1,
+        "unit_price": 436.35,
+        "line_total": 916.34
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 350.15,
+        "line_total": 350.15
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250111",
+    "filename": "INV-20250111.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-22",
+    "due_date": "2025-10-21",
+    "po_number": "PO-88031",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 17679.74,
+    "discount": 0.0,
+    "tax": 3182.35,
+    "shipping": 0.0,
+    "grand_total": 20862.09,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 7.5,
+        "unit_price": 745.02,
+        "line_total": 5587.65
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4.9,
+        "unit_price": 1789.97,
+        "line_total": 8770.85
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.9,
+        "unit_price": 644.62,
+        "line_total": 2514.02
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.6,
+        "unit_price": 310.47,
+        "line_total": 807.22
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250112",
+    "filename": "INV-20250112.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-08-31",
+    "po_number": "PO-88032",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 4779.76,
+    "discount": 238.99,
+    "tax": 860.36,
+    "shipping": 250.0,
+    "grand_total": 5651.13,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.6,
+        "unit_price": 635.73,
+        "line_total": 1652.9
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 22,
+        "unit_price": 142.13,
+        "line_total": 3126.86
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250113",
+    "filename": "INV-20250113.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-16",
+    "due_date": "2025-08-15",
+    "po_number": "N/A",
+    "currency": "EUR",
+    "line_item_count": 5,
+    "subtotal": 17306.36,
+    "discount": 0.0,
+    "tax": 3115.14,
+    "shipping": 120.0,
+    "grand_total": 20541.5,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.4,
+        "unit_price": 647.32,
+        "line_total": 2200.89
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.7,
+        "unit_price": 719.34,
+        "line_total": 4100.24
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 22,
+        "unit_price": 144.68,
+        "line_total": 3182.96
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2,
+        "unit_price": 325.15,
+        "line_total": 650.3
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.8,
+        "unit_price": 1887.36,
+        "line_total": 7171.97
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250114",
+    "filename": "INV-20250114.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-27",
+    "due_date": "2025-10-26",
+    "po_number": "PO-88034",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 3568.99,
+    "discount": 0.0,
+    "tax": 642.42,
+    "shipping": 250.0,
+    "grand_total": 4461.41,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.1,
+        "unit_price": 305.72,
+        "line_total": 642.01
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 21,
+        "unit_price": 139.38,
+        "line_total": 2926.98
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250115",
+    "filename": "INV-20250115.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-12",
+    "due_date": "2025-08-11",
+    "po_number": "PO-88035",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2513.46,
+    "discount": 0.0,
+    "tax": 213.64,
+    "shipping": 50.0,
+    "grand_total": 2777.1,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 20,
+        "unit_price": 48.24,
+        "line_total": 964.8
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 15,
+        "unit_price": 30.82,
+        "line_total": 462.3
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4,
+        "unit_price": 115.73,
+        "line_total": 462.92
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 26,
+        "unit_price": 14.75,
+        "line_total": 383.5
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 9,
+        "unit_price": 26.66,
+        "line_total": 239.94
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250116",
+    "filename": "INV-20250116.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-25",
+    "due_date": "2025-08-24",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2030.57,
+    "discount": 0.0,
+    "tax": 172.6,
+    "shipping": 120.0,
+    "grand_total": 2323.17,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 11,
+        "unit_price": 48.06,
+        "line_total": 528.66
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 12,
+        "unit_price": 28.74,
+        "line_total": 344.88
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 33,
+        "unit_price": 14.71,
+        "line_total": 485.43
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 20,
+        "unit_price": 33.58,
+        "line_total": 671.6
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250117",
+    "filename": "INV-20250117.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-08-27",
+    "due_date": "2025-08-27",
+    "po_number": "PO-88037",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 7026.55,
+    "discount": 0.0,
+    "tax": 597.26,
+    "shipping": 50.0,
+    "grand_total": 7673.81,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.8,
+        "unit_price": 277.01,
+        "line_total": 775.63
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.6,
+        "unit_price": 3615.16,
+        "line_total": 5784.26
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.3,
+        "unit_price": 358.97,
+        "line_total": 466.66
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250118",
+    "filename": "INV-20250118.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-30",
+    "due_date": "2025-06-30",
+    "po_number": "PO-88038",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 9566.64,
+    "discount": 0.0,
+    "tax": 813.16,
+    "shipping": 0.0,
+    "grand_total": 10379.8,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 365.31,
+        "line_total": 365.31
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.4,
+        "unit_price": 269.16,
+        "line_total": 645.98
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.5,
+        "unit_price": 3422.14,
+        "line_total": 8555.35
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250119",
+    "filename": "INV-20250119.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-16",
+    "due_date": "2025-09-15",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1276.38,
+    "discount": 63.82,
+    "tax": 108.49,
+    "shipping": 0.0,
+    "grand_total": 1321.05,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 20,
+        "unit_price": 31.15,
+        "line_total": 623.0
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 13,
+        "unit_price": 50.26,
+        "line_total": 653.38
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250120",
+    "filename": "INV-20250120.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-13",
+    "due_date": "2025-10-12",
+    "po_number": "PO-88040",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 14584.42,
+    "discount": 0.0,
+    "tax": 2625.2,
+    "shipping": 25.0,
+    "grand_total": 17234.62,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.6,
+        "unit_price": 325.06,
+        "line_total": 845.16
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.2,
+        "unit_price": 614.64,
+        "line_total": 1966.85
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.6,
+        "unit_price": 1860.49,
+        "line_total": 6697.76
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 6.7,
+        "unit_price": 757.41,
+        "line_total": 5074.65
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250121",
+    "filename": "INV-20250121.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-15",
+    "due_date": "2025-07-15",
+    "po_number": "N/A",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 11733.78,
+    "discount": 0.0,
+    "tax": 997.37,
+    "shipping": 120.0,
+    "grand_total": 12851.15,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.4,
+        "unit_price": 74.07,
+        "line_total": 177.77
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.5,
+        "unit_price": 279.26,
+        "line_total": 698.15
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.3,
+        "unit_price": 343.03,
+        "line_total": 445.94
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.4,
+        "unit_price": 432.84,
+        "line_total": 1038.82
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.7,
+        "unit_price": 3471.52,
+        "line_total": 9373.1
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250122",
+    "filename": "INV-20250122.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-13",
+    "due_date": "2025-09-11",
+    "po_number": "PO-88042",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 3293.22,
+    "discount": 0.0,
+    "tax": 592.78,
+    "shipping": 250.0,
+    "grand_total": 4136.0,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 12,
+        "unit_price": 148.26,
+        "line_total": 1779.12
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.5,
+        "unit_price": 605.64,
+        "line_total": 1514.1
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250123",
+    "filename": "INV-20250123.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-08-15",
+    "due_date": "2025-10-14",
+    "po_number": "PO-88043",
+    "currency": "EUR",
+    "line_item_count": 3,
+    "subtotal": 6683.32,
+    "discount": 0.0,
+    "tax": 1203.0,
+    "shipping": 120.0,
+    "grand_total": 8006.32,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 15,
+        "unit_price": 150.93,
+        "line_total": 2263.95
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.1,
+        "unit_price": 717.06,
+        "line_total": 3657.01
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.4,
+        "unit_price": 317.65,
+        "line_total": 762.36
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250124",
+    "filename": "INV-20250124.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-01",
+    "due_date": "2025-08-30",
+    "po_number": "PO-88044",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 11195.4,
+    "discount": 0.0,
+    "tax": 2015.17,
+    "shipping": 25.0,
+    "grand_total": 13235.57,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 2.7,
+        "unit_price": 611.3,
+        "line_total": 1650.51
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 21,
+        "unit_price": 144.51,
+        "line_total": 3034.71
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 7.6,
+        "unit_price": 756.46,
+        "line_total": 5749.1
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.5,
+        "unit_price": 304.43,
+        "line_total": 761.08
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250125",
+    "filename": "INV-20250125.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-19",
+    "due_date": "2025-07-19",
+    "po_number": "PO-88045",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 708.04,
+    "discount": 0.0,
+    "tax": 60.18,
+    "shipping": 25.0,
+    "grand_total": 793.22,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.6,
+        "unit_price": 111.51,
+        "line_total": 401.44
+      },
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 21,
+        "unit_price": 14.6,
+        "line_total": 306.6
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250126",
+    "filename": "INV-20250126.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-02",
+    "due_date": "2025-09-01",
+    "po_number": "PO-88046",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 30178.39,
+    "discount": 0.0,
+    "tax": 2565.16,
+    "shipping": 0.0,
+    "grand_total": 32743.55,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7233.51,
+        "line_total": 7233.51
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.6,
+        "unit_price": 924.65,
+        "line_total": 6102.69
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 17,
+        "unit_price": 428.75,
+        "line_total": 7288.75
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 11,
+        "unit_price": 186.1,
+        "line_total": 2047.1
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.5,
+        "unit_price": 5004.23,
+        "line_total": 7506.34
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250127",
+    "filename": "INV-20250127.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-20",
+    "due_date": "2025-08-19",
+    "po_number": "N/A",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 7129.69,
+    "discount": 0.0,
+    "tax": 1283.34,
+    "shipping": 120.0,
+    "grand_total": 8633.03,
+    "is_anomaly": true,
+    "anomaly_type": "ARITHMETIC_TOTAL_MISMATCH",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 5.8,
+        "unit_price": 748.72,
+        "line_total": 4342.58
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 19,
+        "unit_price": 146.69,
+        "line_total": 2787.11
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250128",
+    "filename": "INV-20250128.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-03",
+    "due_date": "2025-07-03",
+    "po_number": "PO-88048",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1978.4,
+    "discount": 0.0,
+    "tax": 168.16,
+    "shipping": 50.0,
+    "grand_total": 2196.56,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 13,
+        "unit_price": 29.15,
+        "line_total": 378.95
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 3.1,
+        "unit_price": 110.36,
+        "line_total": 342.12
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 12,
+        "unit_price": 47.01,
+        "line_total": 564.12
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 21,
+        "unit_price": 33.01,
+        "line_total": 693.21
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250129",
+    "filename": "INV-20250129.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-07-02",
+    "po_number": "PO-88049",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 5796.99,
+    "discount": 0.0,
+    "tax": 492.74,
+    "shipping": 0.0,
+    "grand_total": 6289.73,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.8,
+        "unit_price": 284.2,
+        "line_total": 795.76
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.4,
+        "unit_price": 3417.32,
+        "line_total": 4784.25
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.9,
+        "unit_price": 74.82,
+        "line_total": 216.98
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250130",
+    "filename": "INV-20250130.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-13",
+    "due_date": "2025-07-13",
+    "po_number": "PO-88050",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 8538.13,
+    "discount": 426.91,
+    "tax": 725.74,
+    "shipping": 50.0,
+    "grand_total": 8886.96,
+    "is_anomaly": true,
+    "anomaly_type": "UNREGISTERED_TAX_IDENTIFIER",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 2.6,
+        "unit_price": 78.01,
+        "line_total": 202.83
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.4,
+        "unit_price": 3473.04,
+        "line_total": 8335.3
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250131",
+    "filename": "INV-20250131.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-08-12",
+    "due_date": "2025-09-11",
+    "po_number": "PO-88051",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 9155.96,
+    "discount": 0.0,
+    "tax": 778.26,
+    "shipping": 120.0,
+    "grand_total": 10054.22,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 5.7,
+        "unit_price": 863.94,
+        "line_total": 4924.46
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 10,
+        "unit_price": 423.15,
+        "line_total": 4231.5
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250132",
+    "filename": "INV-20250132.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-20",
+    "due_date": "2025-08-19",
+    "po_number": "PO-88052",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 2397.41,
+    "discount": 0.0,
+    "tax": 203.78,
+    "shipping": 120.0,
+    "grand_total": 2721.19,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 25,
+        "unit_price": 15.19,
+        "line_total": 379.75
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 15,
+        "unit_price": 31.8,
+        "line_total": 477.0
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.1,
+        "unit_price": 113.17,
+        "line_total": 577.17
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 19,
+        "unit_price": 50.71,
+        "line_total": 963.49
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250133",
+    "filename": "INV-20250133.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-28",
+    "due_date": "2025-08-27",
+    "po_number": "PO-88053",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 28878.95,
+    "discount": 0.0,
+    "tax": 2454.71,
+    "shipping": 25.0,
+    "grand_total": 31358.66,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.6,
+        "unit_price": 897.64,
+        "line_total": 5924.42
+      },
+      {
+        "sku": "ULTRASHARP-U27",
+        "description": "Dell UltraSharp 27 4K USB-C Hub Monitor",
+        "quantity": 12,
+        "unit_price": 421.16,
+        "line_total": 5053.92
+      },
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1,
+        "unit_price": 7017.44,
+        "line_total": 7017.44
+      },
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 8,
+        "unit_price": 175.82,
+        "line_total": 1406.56
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.9,
+        "unit_price": 4987.69,
+        "line_total": 9476.61
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250134",
+    "filename": "INV-20250134.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-10",
+    "due_date": "2025-08-09",
+    "po_number": "PO-88054",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 1614.66,
+    "discount": 0.0,
+    "tax": 137.25,
+    "shipping": 50.0,
+    "grand_total": 1801.91,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 598,
+        "unit_price": 0.38,
+        "line_total": 227.24
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 490,
+        "unit_price": 0.03,
+        "line_total": 14.7
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1034,
+        "unit_price": 0.17,
+        "line_total": 175.78
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 9488,
+        "unit_price": 0.09,
+        "line_total": 853.92
+      },
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 17151,
+        "unit_price": 0.02,
+        "line_total": 343.02
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250135",
+    "filename": "INV-20250135.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-02",
+    "due_date": "2025-08-01",
+    "po_number": "PO-88055",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1410.29,
+    "discount": 0.0,
+    "tax": 119.87,
+    "shipping": 0.0,
+    "grand_total": 1530.16,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "LUBE-SYNTH-GREASE",
+        "description": "High Temperature Synthetic Bearing Grease 14oz Cartridge",
+        "quantity": 21,
+        "unit_price": 14.16,
+        "line_total": 297.36
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 16,
+        "unit_price": 30.94,
+        "line_total": 495.04
+      },
+      {
+        "sku": "BOLT-GRADE8-HEX",
+        "description": "Grade 8 High-Strength Hex Cap Screws 1/2-13 (Box of 100)",
+        "quantity": 13,
+        "unit_price": 47.53,
+        "line_total": 617.89
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250136",
+    "filename": "INV-20250136.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-26",
+    "due_date": "2025-06-26",
+    "po_number": "PO-88056",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 8773.28,
+    "discount": 0.0,
+    "tax": 745.73,
+    "shipping": 25.0,
+    "grand_total": 9544.01,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 1.9,
+        "unit_price": 3491.47,
+        "line_total": 6633.79
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 2.5,
+        "unit_price": 412.84,
+        "line_total": 1032.1
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 361.04,
+        "line_total": 361.04
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.9,
+        "unit_price": 78.56,
+        "line_total": 306.38
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.6,
+        "unit_price": 274.98,
+        "line_total": 439.97
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250137",
+    "filename": "INV-20250137.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-07-08",
+    "due_date": "2025-07-08",
+    "po_number": "PO-88057",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 11299.62,
+    "discount": 0.0,
+    "tax": 960.47,
+    "shipping": 25.0,
+    "grand_total": 12285.09,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.8,
+        "unit_price": 74.2,
+        "line_total": 281.96
+      },
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.6,
+        "unit_price": 422.68,
+        "line_total": 676.29
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1.1,
+        "unit_price": 351.6,
+        "line_total": 386.76
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 2.4,
+        "unit_price": 281.4,
+        "line_total": 675.36
+      },
+      {
+        "sku": "FCL-40HC-FREIGHT",
+        "description": "Ocean Freight Standard 40ft High Cube Container Rotterdam-Dar",
+        "quantity": 2.7,
+        "unit_price": 3436.76,
+        "line_total": 9279.25
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250138",
+    "filename": "INV-20250138.txt",
+    "vendor_name": "AWS Cloud Infrastructure Inc.",
+    "invoice_date": "2025-07-23",
+    "due_date": "2025-08-22",
+    "po_number": "PO-88058",
+    "currency": "USD",
+    "line_item_count": 5,
+    "subtotal": 2249.92,
+    "discount": 0.0,
+    "tax": 191.24,
+    "shipping": 50.0,
+    "grand_total": 2491.16,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "S3-STORAGE-STD",
+        "description": "Standard S3 Cloud Storage Provisioning (GB-Month)",
+        "quantity": 22212,
+        "unit_price": 0.02,
+        "line_total": 444.24
+      },
+      {
+        "sku": "RDS-PG-MULTI-AZ",
+        "description": "Relational Database Postgres Multi-AZ High Availability",
+        "quantity": 541,
+        "unit_price": 0.4,
+        "line_total": 216.4
+      },
+      {
+        "sku": "EC2-C5-XLARGE",
+        "description": "Compute Instance Cluster - Linux On-Demand Hours",
+        "quantity": 1491,
+        "unit_price": 0.17,
+        "line_total": 253.47
+      },
+      {
+        "sku": "IAM-KMS-ENCRYPT",
+        "description": "Key Management Service Cryptographic Key Access",
+        "quantity": 475,
+        "unit_price": 0.03,
+        "line_total": 14.25
+      },
+      {
+        "sku": "CLOUDFRONT-CDN",
+        "description": "Data Transfer Out to Global Edge Locations (GB)",
+        "quantity": 14684,
+        "unit_price": 0.09,
+        "line_total": 1321.56
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250139",
+    "filename": "INV-20250139.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-07-11",
+    "po_number": "PO-88059",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1031.11,
+    "discount": 0.0,
+    "tax": 87.64,
+    "shipping": 120.0,
+    "grand_total": 1238.75,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 16,
+        "unit_price": 32.36,
+        "line_total": 517.76
+      },
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.4,
+        "unit_price": 116.67,
+        "line_total": 513.35
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250140",
+    "filename": "INV-20250140.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-13",
+    "due_date": "2025-06-13",
+    "po_number": "PO-88060",
+    "currency": "USD",
+    "line_item_count": 4,
+    "subtotal": 1817.07,
+    "discount": 90.85,
+    "tax": 154.45,
+    "shipping": 0.0,
+    "grand_total": 1880.67,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.9,
+        "unit_price": 431.44,
+        "line_total": 819.74
+      },
+      {
+        "sku": "PORT-STORAGE-DEMUR",
+        "description": "Port Container Yard Demurrage & Storage (Tier 1 Buffer)",
+        "quantity": 3.3,
+        "unit_price": 75.0,
+        "line_total": 247.5
+      },
+      {
+        "sku": "CUSTOMS-CLEARANCE",
+        "description": "Automated Manifest System & TANCIS Import Documentation",
+        "quantity": 1,
+        "unit_price": 333.36,
+        "line_total": 333.36
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.5,
+        "unit_price": 277.65,
+        "line_total": 416.47
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250141",
+    "filename": "INV-20250141.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-14",
+    "due_date": "2025-09-12",
+    "po_number": "PO-88061",
+    "currency": "EUR",
+    "line_item_count": 5,
+    "subtotal": 18260.97,
+    "discount": 0.0,
+    "tax": 3286.97,
+    "shipping": 25.0,
+    "grand_total": 21572.94,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 6,
+        "unit_price": 754.56,
+        "line_total": 4527.36
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 15,
+        "unit_price": 142.1,
+        "line_total": 2131.5
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.5,
+        "unit_price": 298.07,
+        "line_total": 745.17
+      },
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.9,
+        "unit_price": 629.17,
+        "line_total": 2453.76
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4.7,
+        "unit_price": 1787.91,
+        "line_total": 8403.18
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250142",
+    "filename": "INV-20250142.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-07-30",
+    "due_date": "2025-08-29",
+    "po_number": "PO-88062",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 21408.2,
+    "discount": 1070.41,
+    "tax": 1819.7,
+    "shipping": 120.0,
+    "grand_total": 22277.49,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "SAN-ME5024",
+        "description": "PowerVault ME5024 SAS Direct Attached Storage Array",
+        "quantity": 1.1,
+        "unit_price": 7151.14,
+        "line_total": 7866.25
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 5.8,
+        "unit_price": 900.16,
+        "line_total": 5220.93
+      },
+      {
+        "sku": "POWEREDGE-R750",
+        "description": "Dell PowerEdge R750 2U Rackmount Server 128GB RAM",
+        "quantity": 1.7,
+        "unit_price": 4894.72,
+        "line_total": 8321.02
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250143",
+    "filename": "INV-20250143.txt",
+    "vendor_name": "Dell Technologies Global B.V.",
+    "invoice_date": "2025-06-09",
+    "due_date": "2025-07-09",
+    "po_number": "PO-88063",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 7357.68,
+    "discount": 0.0,
+    "tax": 625.4,
+    "shipping": 120.0,
+    "grand_total": 8103.08,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PROSUPPORT-3YR",
+        "description": "Dell ProSupport Plus 24x7 Mission Critical SLA (3 Yrs)",
+        "quantity": 10,
+        "unit_price": 174.55,
+        "line_total": 1745.5
+      },
+      {
+        "sku": "OPTIPLEX-7090",
+        "description": "Dell OptiPlex 7090 Micro Desktop Core i7 32GB",
+        "quantity": 6.2,
+        "unit_price": 905.19,
+        "line_total": 5612.18
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250144",
+    "filename": "INV-20250144.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-07-21",
+    "due_date": "2025-08-20",
+    "po_number": "PO-88064",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 976.56,
+    "discount": 0.0,
+    "tax": 83.01,
+    "shipping": 50.0,
+    "grand_total": 1109.57,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 5.2,
+        "unit_price": 116.35,
+        "line_total": 605.02
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 13,
+        "unit_price": 28.58,
+        "line_total": 371.54
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250145",
+    "filename": "INV-20250145.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-01",
+    "due_date": "2025-08-30",
+    "po_number": "PO-88065",
+    "currency": "EUR",
+    "line_item_count": 4,
+    "subtotal": 13882.4,
+    "discount": 0.0,
+    "tax": 2498.83,
+    "shipping": 25.0,
+    "grand_total": 16406.23,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 4.2,
+        "unit_price": 1834.87,
+        "line_total": 7706.45
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 4.8,
+        "unit_price": 731.39,
+        "line_total": 3510.67
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 13,
+        "unit_price": 146.96,
+        "line_total": 1910.48
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.4,
+        "unit_price": 314.5,
+        "line_total": 754.8
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250146",
+    "filename": "INV-20250146.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-07-28",
+    "due_date": "2025-09-26",
+    "po_number": "PO-88066",
+    "currency": "EUR",
+    "line_item_count": 2,
+    "subtotal": 9122.83,
+    "discount": 0.0,
+    "tax": 1642.11,
+    "shipping": 120.0,
+    "grand_total": 10884.94,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.1,
+        "unit_price": 601.1,
+        "line_total": 1863.41
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.9,
+        "unit_price": 1861.39,
+        "line_total": 7259.42
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250147",
+    "filename": "INV-20250147.txt",
+    "vendor_name": "Maersk Ocean Freight & Logistics A/S",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-06-11",
+    "po_number": "PO-88067",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 1089.97,
+    "discount": 0.0,
+    "tax": 92.65,
+    "shipping": 250.0,
+    "grand_total": 1432.62,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "BAF-FUEL-SURCHARGE",
+        "description": "Bunker Adjustment Factor (BAF) Environmental Compliance",
+        "quantity": 1.4,
+        "unit_price": 408.44,
+        "line_total": 571.82
+      },
+      {
+        "sku": "THC-DEST-TERMINAL",
+        "description": "Terminal Handling Charges (THC) Port of Dar es Salaam",
+        "quantity": 1.8,
+        "unit_price": 287.86,
+        "line_total": 518.15
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250148",
+    "filename": "INV-20250148.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-13",
+    "due_date": "2025-09-12",
+    "po_number": "PO-88068",
+    "currency": "USD",
+    "line_item_count": 2,
+    "subtotal": 841.27,
+    "discount": 0.0,
+    "tax": 71.51,
+    "shipping": 25.0,
+    "grand_total": 937.78,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.3,
+        "unit_price": 117.95,
+        "line_total": 507.19
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 12,
+        "unit_price": 27.84,
+        "line_total": 334.08
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250149",
+    "filename": "INV-20250149.txt",
+    "vendor_name": "Siemens Industrial Automation AG",
+    "invoice_date": "2025-06-05",
+    "due_date": "2025-08-04",
+    "po_number": "PO-88069",
+    "currency": "EUR",
+    "line_item_count": 5,
+    "subtotal": 16958.82,
+    "discount": 0.0,
+    "tax": 3052.59,
+    "shipping": 25.0,
+    "grand_total": 20036.41,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "HMI-KTP-900",
+        "description": "SIMATIC HMI Comfort Panel 9-Inch Touchscreen",
+        "quantity": 3.7,
+        "unit_price": 603.69,
+        "line_total": 2233.65
+      },
+      {
+        "sku": "CABLE-PROFINET",
+        "description": "Shielded Industrial Ethernet Cat6A Cable Reel 500m",
+        "quantity": 2.5,
+        "unit_price": 312.73,
+        "line_total": 781.83
+      },
+      {
+        "sku": "PLC-S7-1500",
+        "description": "SIMATIC S7-1500 Modular Programmable Logic Controller",
+        "quantity": 3.8,
+        "unit_price": 1888.99,
+        "line_total": 7178.16
+      },
+      {
+        "sku": "DRIVE-SINAMICS",
+        "description": "Sinamics G120 Variable Frequency Inverter Drive 15kW",
+        "quantity": 6.9,
+        "unit_price": 715.28,
+        "line_total": 4935.43
+      },
+      {
+        "sku": "SENSOR-VIB-IEPE",
+        "description": "Industrial Triaxial Piezoelectric Vibration Sensor",
+        "quantity": 13,
+        "unit_price": 140.75,
+        "line_total": 1829.75
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-20250150",
+    "filename": "INV-20250150.txt",
+    "vendor_name": "Fastenal Industrial Supply Co.",
+    "invoice_date": "2025-08-08",
+    "due_date": "2025-09-07",
+    "po_number": "PO-88070",
+    "currency": "USD",
+    "line_item_count": 3,
+    "subtotal": 1619.95,
+    "discount": 0.0,
+    "tax": 137.7,
+    "shipping": 120.0,
+    "grand_total": 1877.65,
+    "is_anomaly": false,
+    "anomaly_type": "NONE",
+    "line_items": [
+      {
+        "sku": "DRILL-COBALT-SET",
+        "description": "Heavy Duty M42 Cobalt Jobber Length Drill Bit Set 29-Pc",
+        "quantity": 4.4,
+        "unit_price": 120.2,
+        "line_total": 528.88
+      },
+      {
+        "sku": "LOCKTITE-THREAD-242",
+        "description": "Loctite 242 Medium Strength Threadlocker 50ml Bottle",
+        "quantity": 11,
+        "unit_price": 29.12,
+        "line_total": 320.32
+      },
+      {
+        "sku": "SAFETY-GLOVE-CUT5",
+        "description": "ANSI Cut Level A5 Nitrile Coated Work Gloves (Pack of 12)",
+        "quantity": 25,
+        "unit_price": 30.83,
+        "line_total": 770.75
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Dell Technologies Global B.V.
+ADDRESS:  One Dell Way, Round Rock, TX 78682, USA
+TAX ID:   US-EIN-74-2487834
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250131            DATE:     2025-08-12
+PURCHASE ORDER: PO-88051            DUE DATE: 2025-09-11
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+OPTIPLEX-7090      Dell OptiPlex 7090 Micro Desktop C    5.7    $863.94  $4,924.46
+ULTRASHARP-U27     Dell UltraSharp 27 4K USB-C Hub Mo     10    $423.15  $4,231.50
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       9,155.96
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         778.26
+SHIPPING & FREIGHT:                                          $         120.00
+================================================================================
+TOTAL DUE:                                                   $      10,054.22
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250131.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

@@ -1,0 +1,30 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Maersk Ocean Freight & Logistics A/S
+ADDRESS:  Esplanaden 50, 1098 Copenhagen K, Denmark
+TAX ID:   DK-CVR-22756214
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250054            DATE:     2025-08-13
+PURCHASE ORDER: PO-88054            DUE DATE: 2025-08-13
+PAYMENT TERMS:  Due Upon Receipt                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+THC-DEST-TERMINAL  Terminal Handling Charges (THC) Po    1.8    $281.85    $507.33
+FCL-40HC-FREIGHT   Ocean Freight Standard 40ft High C    2.4  $3,534.41  $8,482.58
+PORT-STORAGE-DEMUR Port Container Yard Demurrage & St    2.2     $75.80    $166.76
+BAF-FUEL-SURCHARGE Bunker Adjustment Factor (BAF) Env    2.1    $436.97    $917.64
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $      10,074.31
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         856.32
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $      10,980.63
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250054.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

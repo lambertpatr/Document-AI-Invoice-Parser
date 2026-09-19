@@ -1,0 +1,31 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250141            DATE:     2025-07-14
+PURCHASE ORDER: PO-88061            DUE DATE: 2025-09-12
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+DRIVE-SINAMICS     Sinamics G120 Variable Frequency I      6    €754.56  €4,527.36
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      15    €142.10  €2,131.50
+CABLE-PROFINET     Shielded Industrial Ethernet Cat6A    2.5    €298.07    €745.17
+HMI-KTP-900        SIMATIC HMI Comfort Panel 9-Inch T    3.9    €629.17  €2,453.76
+PLC-S7-1500        SIMATIC S7-1500 Modular Programmab    4.7  €1,787.91  €8,403.18
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €      18,260.97
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       3,286.97
+SHIPPING & FREIGHT:                                          €          25.00
+================================================================================
+TOTAL DUE:                                                   €      21,572.94
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250141.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

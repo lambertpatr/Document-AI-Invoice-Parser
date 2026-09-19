@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250123            DATE:     2025-08-15
+PURCHASE ORDER: PO-88043            DUE DATE: 2025-10-14
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      15    €150.93  €2,263.95
+DRIVE-SINAMICS     Sinamics G120 Variable Frequency I    5.1    €717.06  €3,657.01
+CABLE-PROFINET     Shielded Industrial Ethernet Cat6A    2.4    €317.65    €762.36
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €       6,683.32
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       1,203.00
+SHIPPING & FREIGHT:                                          €         120.00
+================================================================================
+TOTAL DUE:                                                   €       8,006.32
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250123.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

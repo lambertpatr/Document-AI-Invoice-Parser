@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Dell Technologies Global B.V.
+ADDRESS:  One Dell Way, Round Rock, TX 78682, USA
+TAX ID:   US-EIN-74-2487834
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250142            DATE:     2025-07-30
+PURCHASE ORDER: PO-88062            DUE DATE: 2025-08-29
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SAN-ME5024         PowerVault ME5024 SAS Direct Attac    1.1  $7,151.14  $7,866.25
+OPTIPLEX-7090      Dell OptiPlex 7090 Micro Desktop C    5.8    $900.16  $5,220.93
+POWEREDGE-R750     Dell PowerEdge R750 2U Rackmount S    1.7  $4,894.72  $8,321.02
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $      21,408.20
+DISCOUNT:                                                    -$      1,070.41
+TAX / VAT (8.5%):                                            $       1,819.70
+SHIPPING & FREIGHT:                                          $         120.00
+================================================================================
+TOTAL DUE:                                                   $      22,277.49
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250142.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

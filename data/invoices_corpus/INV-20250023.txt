@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250023            DATE:     2025-07-04
+PURCHASE ORDER: PO-88023            DUE DATE: 2025-09-02
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+PLC-S7-1500        SIMATIC S7-1500 Modular Programmab    3.8  €1,902.99  €7,231.36
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      16    €152.02  €2,432.32
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €       9,663.68
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       1,739.46
+SHIPPING & FREIGHT:                                          €           0.00
+================================================================================
+TOTAL DUE:                                                   €      11,403.14
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250023.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

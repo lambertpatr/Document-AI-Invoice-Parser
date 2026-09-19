@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   US-EIN-41-0948415
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250093            DATE:     2025-08-02
+PURCHASE ORDER: PO-88013            DUE DATE: 2025-09-01
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+BOLT-GRADE8-HEX    Grade 8 High-Strength Hex Cap Scre     15     $50.43    $756.45
+SAFETY-GLOVE-CUT5  ANSI Cut Level A5 Nitrile Coated W     20     $30.68    $613.60
+LOCKTITE-THREAD-242 Loctite 242 Medium Strength Thread     12     $28.97    $347.64
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       1,717.69
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         146.00
+SHIPPING & FREIGHT:                                          $          50.00
+================================================================================
+TOTAL DUE:                                                   $       1,913.69
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250093.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

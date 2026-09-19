@@ -1,0 +1,30 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: AWS Cloud Infrastructure Inc.
+ADDRESS:  410 Terry Ave N, Seattle, WA 98109, USA
+TAX ID:   US-EIN-91-1646860
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250096            DATE:     2025-08-27
+PURCHASE ORDER: PO-88016            DUE DATE: 2025-09-26
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+S3-STORAGE-STD     Standard S3 Cloud Storage Provisio  19462      $0.02    $389.24
+IAM-KMS-ENCRYPT    Key Management Service Cryptograph    577      $0.03     $17.31
+EC2-C5-XLARGE      Compute Instance Cluster - Linux O   1315      $0.16    $210.40
+CLOUDFRONT-CDN     Data Transfer Out to Global Edge L  16794      $0.08  $1,343.52
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       1,960.47
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         166.64
+SHIPPING & FREIGHT:                                          $         250.00
+================================================================================
+TOTAL DUE:                                                   $       2,377.11
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250096.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

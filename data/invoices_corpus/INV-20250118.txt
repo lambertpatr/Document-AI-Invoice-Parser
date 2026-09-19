@@ -1,0 +1,29 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Maersk Ocean Freight & Logistics A/S
+ADDRESS:  Esplanaden 50, 1098 Copenhagen K, Denmark
+TAX ID:   NOT PROVIDED
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250118            DATE:     2025-06-30
+PURCHASE ORDER: PO-88038            DUE DATE: 2025-06-30
+PAYMENT TERMS:  Due Upon Receipt                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+CUSTOMS-CLEARANCE  Automated Manifest System & TANCIS      1    $365.31    $365.31
+THC-DEST-TERMINAL  Terminal Handling Charges (THC) Po    2.4    $269.16    $645.98
+FCL-40HC-FREIGHT   Ocean Freight Standard 40ft High C    2.5  $3,422.14  $8,555.35
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       9,566.64
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         813.16
+SHIPPING & FREIGHT:                                          $           0.00
+================================================================================
+TOTAL DUE:                                                   $      10,379.80
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250118.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

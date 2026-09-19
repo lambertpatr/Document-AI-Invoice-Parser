@@ -1,0 +1,30 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250016            DATE:     2025-06-17
+PURCHASE ORDER: PO-88016            DUE DATE: 2025-08-16
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SENSOR-VIB-IEPE    Industrial Triaxial Piezoelectric      16    €152.23  €2,435.68
+HMI-KTP-900        SIMATIC HMI Comfort Panel 9-Inch T    4.2    €593.54  €2,492.87
+PLC-S7-1500        SIMATIC S7-1500 Modular Programmab    3.4  €1,806.56  €6,142.30
+CABLE-PROFINET     Shielded Industrial Ethernet Cat6A    2.7    €321.81    €868.89
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €      11,939.74
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       2,149.15
+SHIPPING & FREIGHT:                                          €          25.00
+================================================================================
+TOTAL DUE:                                                   €      14,113.89
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250016.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

@@ -1,0 +1,31 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Dell Technologies Global B.V.
+ADDRESS:  One Dell Way, Round Rock, TX 78682, USA
+TAX ID:   US-EIN-74-2487834
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250126            DATE:     2025-08-02
+PURCHASE ORDER: PO-88046            DUE DATE: 2025-09-01
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+SAN-ME5024         PowerVault ME5024 SAS Direct Attac      1  $7,233.51  $7,233.51
+OPTIPLEX-7090      Dell OptiPlex 7090 Micro Desktop C    6.6    $924.65  $6,102.69
+ULTRASHARP-U27     Dell UltraSharp 27 4K USB-C Hub Mo     17    $428.75  $7,288.75
+PROSUPPORT-3YR     Dell ProSupport Plus 24x7 Mission      11    $186.10  $2,047.10
+POWEREDGE-R750     Dell PowerEdge R750 2U Rackmount S    1.5  $5,004.23  $7,506.34
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $      30,178.39
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $       2,565.16
+SHIPPING & FREIGHT:                                          $           0.00
+================================================================================
+TOTAL DUE:                                                   $      32,743.55
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250126.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

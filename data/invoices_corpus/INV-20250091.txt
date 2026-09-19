@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Dell Technologies Global B.V.
+ADDRESS:  One Dell Way, Round Rock, TX 78682, USA
+TAX ID:   US-EIN-74-2487834
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250091            DATE:     2025-08-12
+PURCHASE ORDER: PO-88011            DUE DATE: 2025-09-11
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+PROSUPPORT-3YR     Dell ProSupport Plus 24x7 Mission      12    $188.08  $2,256.96
+OPTIPLEX-7090      Dell OptiPlex 7090 Micro Desktop C    7.7    $913.41  $7,033.26
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       9,290.22
+DISCOUNT:                                                    -$        464.51
+TAX / VAT (8.5%):                                            $         789.67
+SHIPPING & FREIGHT:                                          $         250.00
+================================================================================
+TOTAL DUE:                                                   $       9,865.38
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250091.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

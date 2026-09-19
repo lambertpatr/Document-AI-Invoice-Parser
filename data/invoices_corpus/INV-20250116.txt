@@ -1,0 +1,30 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   US-EIN-41-0948415
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250116            DATE:     2025-07-25
+PURCHASE ORDER: N/A            DUE DATE: 2025-08-24
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+BOLT-GRADE8-HEX    Grade 8 High-Strength Hex Cap Scre     11     $48.06    $528.66
+LOCKTITE-THREAD-242 Loctite 242 Medium Strength Thread     12     $28.74    $344.88
+LUBE-SYNTH-GREASE  High Temperature Synthetic Bearing     33     $14.71    $485.43
+SAFETY-GLOVE-CUT5  ANSI Cut Level A5 Nitrile Coated W     20     $33.58    $671.60
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       2,030.57
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         172.60
+SHIPPING & FREIGHT:                                          $         120.00
+================================================================================
+TOTAL DUE:                                                   $       2,323.17
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250116.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

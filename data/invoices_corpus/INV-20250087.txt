@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Maersk Ocean Freight & Logistics A/S
+ADDRESS:  Esplanaden 50, 1098 Copenhagen K, Denmark
+TAX ID:   DK-CVR-22756214
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250087            DATE:     2025-06-26
+PURCHASE ORDER: N/A            DUE DATE: 2025-06-26
+PAYMENT TERMS:  Due Upon Receipt                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+BAF-FUEL-SURCHARGE Bunker Adjustment Factor (BAF) Env    1.8    $412.02    $741.64
+FCL-40HC-FREIGHT   Ocean Freight Standard 40ft High C      2  $3,558.82  $7,117.64
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $       7,859.28
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $         668.04
+SHIPPING & FREIGHT:                                          $         120.00
+================================================================================
+TOTAL DUE:                                                   $       8,647.32
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250087.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

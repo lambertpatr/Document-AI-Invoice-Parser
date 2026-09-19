@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250010            DATE:     2025-07-14
+PURCHASE ORDER: PO-88010            DUE DATE: 2025-09-12
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+CABLE-PROFINET     Shielded Industrial Ethernet Cat6A    2.2    €294.72    €648.38
+DRIVE-SINAMICS     Sinamics G120 Variable Frequency I    7.2    €707.36  €5,092.99
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €       5,741.37
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       1,033.45
+SHIPPING & FREIGHT:                                          €           0.00
+================================================================================
+TOTAL DUE:                                                   €       6,774.82
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250010.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

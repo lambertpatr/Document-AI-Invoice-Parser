@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   US-EIN-41-0948415
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250148            DATE:     2025-08-13
+PURCHASE ORDER: PO-88068            DUE DATE: 2025-09-12
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+DRILL-COBALT-SET   Heavy Duty M42 Cobalt Jobber Lengt    4.3    $117.95    $507.19
+LOCKTITE-THREAD-242 Loctite 242 Medium Strength Thread     12     $27.84    $334.08
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $         841.27
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $          71.51
+SHIPPING & FREIGHT:                                          $          25.00
+================================================================================
+TOTAL DUE:                                                   $         937.78
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250148.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Siemens Industrial Automation AG
+ADDRESS:  Werner-von-Siemens-Strasse 1, 80333 Munich, Germany
+TAX ID:   DE-VAT-129274202
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250014            DATE:     2025-06-08
+PURCHASE ORDER: PO-88014            DUE DATE: 2025-08-07
+PAYMENT TERMS:  Net 60                 CURRENCY: EUR
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+HMI-KTP-900        SIMATIC HMI Comfort Panel 9-Inch T    2.2    €618.56  €1,360.83
+PLC-S7-1500        SIMATIC S7-1500 Modular Programmab    5.4  €1,855.76 €10,021.10
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    €      11,381.93
+DISCOUNT:                                                    -€          0.00
+TAX / VAT (18.0%):                                           €       2,048.75
+SHIPPING & FREIGHT:                                          €           0.00
+================================================================================
+TOTAL DUE:                                                   €      13,430.68
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250014.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281

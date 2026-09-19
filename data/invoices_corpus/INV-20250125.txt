@@ -1,0 +1,28 @@
+================================================================================
+                             COMMERCIAL INVOICE
+================================================================================
+SUPPLIER: Fastenal Industrial Supply Co.
+ADDRESS:  2001 Theurer Blvd, Winona, MN 55987, USA
+TAX ID:   US-EIN-41-0948415
+--------------------------------------------------------------------------------
+BILL TO:  Acme Global Industries LLC
+ADDRESS:  100 Industrial Parkway, Chicago, IL 60601, USA
+--------------------------------------------------------------------------------
+INVOICE NUMBER: INV-20250125            DATE:     2025-06-19
+PURCHASE ORDER: PO-88045            DUE DATE: 2025-07-19
+PAYMENT TERMS:  Net 30                 CURRENCY: USD
+================================================================================
+ITEM / SKU         DESCRIPTION                           QTY  UNIT RATE     AMOUNT
+--------------------------------------------------------------------------------
+DRILL-COBALT-SET   Heavy Duty M42 Cobalt Jobber Lengt    3.6    $111.51    $401.44
+LUBE-SYNTH-GREASE  High Temperature Synthetic Bearing     21     $14.60    $306.60
+--------------------------------------------------------------------------------
+SUBTOTAL:                                                    $         708.04
+DISCOUNT:                                                    -$          0.00
+TAX / VAT (8.5%):                                            $          60.18
+SHIPPING & FREIGHT:                                          $          25.00
+================================================================================
+TOTAL DUE:                                                   $         793.22
+================================================================================
+Remittance Instructions: Please remit payment via ACH/Wire referencing INV-20250125.
+Bank: Global Commercial Banking | IBAN/Routing: US99COMM88371900281
