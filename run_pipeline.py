@@ -14,6 +14,8 @@ Executes the complete Document AI Invoice Extraction & 3-Way Reconciliation Suit
 import os
 import sys
 import time
+import json
+import argparse
 
 WORKSPACE_DIR = os.path.dirname(os.path.abspath(__file__))
 if WORKSPACE_DIR not in sys.path:
@@ -26,15 +28,80 @@ from src.math_reconciler_and_validator import MathReconciler
 from src.export_engine import ExportEngine
 from generate_invoice_dashboard import generate_invoice_html_dashboard
 
+def parse_single_file(filepath: str, as_json: bool = False):
+    """Processes a single invoice text file and returns parsed entities & audit summary."""
+    if not os.path.exists(filepath):
+        print(f"Error: File not found at {filepath}", file=sys.stderr)
+        sys.exit(1)
+
+    dirname = os.path.dirname(filepath) or "."
+    filename = os.path.basename(filepath)
+    loader = DocumentLoader(dirname)
+    doc = loader.load_document(filename)
+
+    header_data = RegexInvoiceParser.parse_header_and_totals(doc)
+    inv_num = header_data["invoice_number"]
+    line_items = TableExtractor.extract_line_items(doc["table_section"], inv_num)
+    audit_summary = MathReconciler.audit_invoice(header_data, line_items)
+
+    result = {
+        "invoice_number": inv_num,
+        "vendor_name": header_data.get("vendor_name"),
+        "purchase_order": header_data.get("purchase_order"),
+        "tax_id": header_data.get("tax_id"),
+        "currency": header_data.get("currency"),
+        "subtotal": header_data.get("subtotal"),
+        "tax_amount": header_data.get("tax_amount"),
+        "discount_amount": header_data.get("discount_amount"),
+        "shipping_amount": header_data.get("shipping_amount"),
+        "total_due": header_data.get("total_due"),
+        "audit_status": audit_summary.get("status"),
+        "audit_discrepancy": audit_summary.get("discrepancy", 0.0),
+        "audit_notes": audit_summary.get("notes", []),
+        "line_items_count": len(line_items),
+        "line_items": line_items
+    }
+
+    if as_json:
+        print(json.dumps(result, indent=2))
+    else:
+        print("\n" + "=" * 60)
+        print(f" INVOICE AUDIT REPORT: {inv_num}")
+        print("=" * 60)
+        print(f" Vendor:          {result['vendor_name']}")
+        print(f" PO Number:       {result['purchase_order']}")
+        print(f" Tax ID:          {result['tax_id']}")
+        print(f" Status:          {result['audit_status']}")
+        print(f" Total Due:       {result['currency']} {result['total_due']:,.2f}")
+        print(f" Line Items:      {result['line_items_count']}")
+        print("-" * 60)
+        for idx, item in enumerate(line_items, 1):
+            print(f"  [{idx}] SKU: {item.get('sku')} | Qty: {item.get('quantity')} | Rate: {item.get('unit_rate')} | Total: {item.get('line_total')}")
+        print("=" * 60)
+
+    return result
+
 def main():
+    parser = argparse.ArgumentParser(description="Document AI Invoice Parser & 3-Way Reconciliation CLI")
+    parser.add_argument("--file", "-f", type=str, help="Process a single invoice file")
+    parser.add_argument("--json", action="store_true", help="Output results in JSON format")
+    parser.add_argument("--corpus", "-c", type=str, default=os.path.join(WORKSPACE_DIR, "data", "invoices_corpus"), help="Path to corpus directory")
+    parser.add_argument("--exports", "-e", type=str, default=os.path.join(WORKSPACE_DIR, "exports"), help="Path to exports directory")
+    parser.add_argument("--reports", "-r", type=str, default=os.path.join(WORKSPACE_DIR, "reports"), help="Path to reports directory")
+    args = parser.parse_args()
+
+    if args.file:
+        parse_single_file(args.file, as_json=args.json)
+        return
+
     print("=" * 85)
     print("      DOCUMENT AI | INVOICE PARSER & 3-WAY RECONCILIATION ENGINE")
     print("=" * 85)
 
     start_time = time.time()
-    corpus_dir = os.path.join(WORKSPACE_DIR, "data", "invoices_corpus")
-    exports_dir = os.path.join(WORKSPACE_DIR, "exports")
-    reports_dir = os.path.join(WORKSPACE_DIR, "reports")
+    corpus_dir = args.corpus
+    exports_dir = args.exports
+    reports_dir = args.reports
 
     # 1. Check or Generate Corpus
     if not os.path.exists(corpus_dir) or len(os.listdir(corpus_dir)) == 0:
